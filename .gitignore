@@ -1,0 +1,13 @@
+node_modules/
+.local/
+.expo/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+/apps/mobile/android/
+/apps/mobile/ios/
+/apps/web/src/landing/generated/
+/apps/web/public/v7/

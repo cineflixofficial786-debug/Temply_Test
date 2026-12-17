@@ -1,0 +1,39 @@
+{
+  "name": "temply",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.12.1",
+  "engines": { "node": "^24.3.0" },
+  "workspaces": ["apps/*", "packages/*", "services/*"],
+  "scripts": {
+    "dev:web": "npm run dev -w @temply/web",
+    "dev:mobile": "npm run dev -w @temply/mobile",
+    "dev:api": "npm run dev -w @temply/api",
+    "dev:admin": "npm run dev -w @temply/admin",
+    "dev:smtp": "npm run dev -w @temply/mail-ingress",
+    "dev:worker": "npm run worker -w @temply/mail-ingress",
+    "dev:retention": "npm run retention -w @temply/mail-ingress",
+    "dev:push": "npm run push -w @temply/mail-ingress",
+    "build:web": "npm run build -w @temply/web",
+    "preview:web": "node scripts/serve-web.mjs",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "test": "node --test \"apps/**/test/*.test.ts\" \"packages/**/test/*.test.ts\"",
+    "test:postgres": "node scripts/test-local-database.mjs",
+    "test:db": "node scripts/test-local-database.mjs --schema",
+    "test:web:integration": "node scripts/test-local-database.mjs --schema --web",
+    "test:native:integration": "node scripts/test-local-database.mjs --schema --native",
+    "test:restore": "node scripts/test-local-database.mjs --schema --restore",
+    "test:integration": "node scripts/test-local-database.mjs --schema --guest --inbox --smtp --mime --messages --retention --events --push --admin"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "eslint": "^10.16.0",
+    "playwright-core": "1.65.1",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.59.0"
+  },
+  "overrides": {
+    "@expo/fingerprint": { "minimatch": "11.0.9" }
+  }
+}

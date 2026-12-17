@@ -1,0 +1,13 @@
+**/node_modules
+**/.expo
+**/dist
+.local
+.git
+.agents
+.codex
+.aws
+**/.env
+**/.env.*
+**/secrets
+apps/mobile/android
+apps/mobile/ios
