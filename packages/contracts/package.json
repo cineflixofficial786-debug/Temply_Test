@@ -1,0 +1,11 @@
+{
+  "name": "@temply/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@temply/validation": "0.1.0",
+    "zod": "4.6.7"
+  }
+}

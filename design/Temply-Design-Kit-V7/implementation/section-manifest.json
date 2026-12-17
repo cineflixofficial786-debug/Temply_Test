@@ -1,0 +1,195 @@
+[
+  {
+    "id": "hero",
+    "classes": [
+      "hero"
+    ],
+    "heading": "Temporary email. Made simple.",
+    "buttons": []
+  },
+  {
+    "id": "how",
+    "classes": [
+      "apps"
+    ],
+    "heading": "See the inbox on your phone.",
+    "buttons": []
+  },
+  {
+    "id": "product-film",
+    "classes": [
+      "product-film",
+      "wrap"
+    ],
+    "heading": "From address to inbox.",
+    "buttons": []
+  },
+  {
+    "id": "demo",
+    "classes": [
+      "speed2"
+    ],
+    "heading": "Try it with one message.",
+    "buttons": [
+      {
+        "id": null,
+        "text": "Copy address",
+        "class": [
+          "btn"
+        ]
+      },
+      {
+        "id": "load",
+        "text": "Load sample",
+        "class": [
+          "btn",
+          "primary"
+        ]
+      },
+      {
+        "id": "v7-extend",
+        "text": "Extend",
+        "class": []
+      },
+      {
+        "id": null,
+        "text": "Copy code",
+        "class": [
+          "btn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "steps",
+    "classes": [
+      "how"
+    ],
+    "heading": null,
+    "buttons": [
+      {
+        "id": null,
+        "text": "Generate",
+        "class": []
+      },
+      {
+        "id": null,
+        "text": "Copy",
+        "class": []
+      },
+      {
+        "id": null,
+        "text": "Receive",
+        "class": []
+      }
+    ]
+  },
+  {
+    "id": "easy",
+    "classes": [
+      "easy",
+      "wrap"
+    ],
+    "heading": "Built for the short stay.",
+    "buttons": [
+      {
+        "id": null,
+        "text": "Copy your address Use the generated address or choose another demo domain.",
+        "class": [
+          "ef",
+          "on"
+        ]
+      },
+      {
+        "id": null,
+        "text": "Copy a code Open a sample verification email and copy its code.",
+        "class": [
+          "ef"
+        ]
+      },
+      {
+        "id": null,
+        "text": "Preview attachments Explore a sample PDF receipt from the inbox.",
+        "class": [
+          "ef"
+        ]
+      },
+      {
+        "id": null,
+        "text": "Watch the timer See when the demo address expires or extend its time.",
+        "class": [
+          "ef"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "foryou",
+    "classes": [
+      "foryou2"
+    ],
+    "heading": "Different tasks. One small inbox.",
+    "buttons": [
+      {
+        "id": null,
+        "text": "Everyday",
+        "class": [
+          "on"
+        ]
+      },
+      {
+        "id": null,
+        "text": "Developers",
+        "class": []
+      },
+      {
+        "id": null,
+        "text": "One-off signups",
+        "class": []
+      }
+    ]
+  },
+  {
+    "id": "check",
+    "classes": [
+      "wrap",
+      "check2"
+    ],
+    "heading": "Know what arrived.",
+    "buttons": [
+      {
+        "id": "next-card",
+        "text": "Next sample",
+        "class": [
+          "btn",
+          "deck-toggle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scenarios",
+    "classes": [
+      "reviews"
+    ],
+    "heading": "A few ways to try it.",
+    "buttons": []
+  },
+  {
+    "id": "faq",
+    "classes": [
+      "wrap",
+      "faq2"
+    ],
+    "heading": "Good questions.",
+    "buttons": []
+  },
+  {
+    "id": null,
+    "classes": [
+      "final2"
+    ],
+    "heading": "One temporary address. One less thing to keep.",
+    "buttons": []
+  }
+]

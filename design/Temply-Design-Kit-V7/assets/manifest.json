@@ -1,0 +1,27 @@
+[
+  {
+    "file": "assets/Temply-Demo-Preview.png",
+    "bytes": 54647,
+    "sha256": "70975cbb1a6f1142c53b3edc8e3f0c99b5a45245da5fc0b645cc248c7e34dd0e"
+  },
+  {
+    "file": "assets/Temply-Emblem.svg",
+    "bytes": 3099,
+    "sha256": "6f6759dd6ded9d391823071dcb5a939ee6df4e06904b6139b37568df470a1d07"
+  },
+  {
+    "file": "assets/Temply-Logo-Reversed.svg",
+    "bytes": 7302,
+    "sha256": "8c68bc0d61a21b247ba367d4791ea2cd8cb8efd9dd9dc3e2f815ba9b074cf789"
+  },
+  {
+    "file": "assets/Temply-Logo.svg",
+    "bytes": 7305,
+    "sha256": "85fca75ca007cb160bd05928b7d496e9260997fc2bc26afb6d6c02f953ae724f"
+  },
+  {
+    "file": "assets/Temply-Product-Demo.mp4",
+    "bytes": 2879897,
+    "sha256": "dac0390541fd75e7fd88b64c3d92a560770c47459537d40c80bdb12a937b9cdb"
+  }
+]

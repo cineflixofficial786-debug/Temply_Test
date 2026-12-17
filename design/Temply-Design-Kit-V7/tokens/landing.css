@@ -1,0 +1,31 @@
+/* Landing tokens: preserve source cascade for exact parity. */
+:root {
+  --bg: #F6F5F1;
+  --sand: #E9E3FA;
+  --ink: #1C1A3B;
+  --sub: #5A5770;
+  --cta: #5B4BFF;
+  --coral: #5B4BFF;
+  --mint: #CFC6FF;
+  --deep: #0F0E22;
+  --band: #1C1A3B;
+  --pink: #FFBCF2;
+  --lav: #F0D7FF;
+  --sun: #FFA946;
+  --temply-background: #F6F5F1;
+  --temply-ink: #1C1A3B;
+  --temply-primary: #5B4BFF;
+  --temply-muted: #5A5770;
+  --temply-lavender-surface: #E9E3FA;
+  --temply-deep: #0F0E22;
+  --temply-band: #1C1A3B;
+  --temply-pale-indigo: #CFC6FF;
+  --temply-pink: #FFBCF2;
+  --temply-lavender: #F0D7FF;
+  --temply-sun: #FFA946;
+  --temply-white: #FFFFFF;
+  --temply-paper: #FFFDF9;
+  --temply-line: #D9D6CC;
+  --temply-primary-border: #241C81;
+  --temply-success: #1E7A4C;
+}

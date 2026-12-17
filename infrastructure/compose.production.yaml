@@ -1,0 +1,46 @@
+# Production-only ARM64 and static network overlay.
+# Use with compose.yaml; never use the stage overlay for production.
+x-runtime-image: &runtime-image "temply-runtime:${TEMPLY_RELEASE_TAG:?Set the frozen production release tag}"
+x-web-image: &web-image "temply-web:${TEMPLY_RELEASE_TAG:?Set the frozen production release tag}"
+
+services:
+  db:
+    platform: linux/arm64
+  migrate:
+    image: *runtime-image
+    platform: linux/arm64
+  api:
+    image: *runtime-image
+    platform: linux/arm64
+  worker:
+    image: *runtime-image
+    platform: linux/arm64
+  retention:
+    image: *runtime-image
+    platform: linux/arm64
+  web:
+    image: *web-image
+    platform: linux/arm64
+    volumes:
+      - ./Caddyfile.production:/etc/caddy/Caddyfile:ro
+  smtp:
+    image: *runtime-image
+    platform: linux/arm64
+    environment:
+      TEMPLY_SMTP_LOG_CONNECTION_CLOSES: "false"
+  admin:
+    image: *runtime-image
+    platform: linux/arm64
+  push:
+    image: *runtime-image
+    platform: linux/arm64
+
+networks:
+  database:
+    ipam:
+      config:
+        - subnet: "${TEMPLY_DATABASE_SUBNET:?Set the cleared production database subnet}"
+  gateway:
+    ipam:
+      config:
+        - subnet: "${TEMPLY_GATEWAY_SUBNET:?Set the cleared production gateway subnet}"

@@ -1,0 +1,27 @@
+{$TEMPLY_WEB_HOST} {
+	@admin path /api/admin /api/admin/*
+	respond @admin 404
+	header X-Content-Type-Options nosniff
+	header Referrer-Policy strict-origin-when-cross-origin
+	@utility path /inbox /inbox/ /inbox.html
+	header @utility X-Robots-Tag "noindex, nofollow"
+	header @utility Cache-Control "private, no-store"
+
+	handle /api/v1/* {
+		reverse_proxy api:3001 {
+			flush_interval -1
+		}
+	}
+
+	handle {
+		root * /var/www/temply
+		try_files {path} {path}.html {path}/index.html =404
+		file_server
+	}
+
+	handle_errors 404 {
+		root * /var/www/temply
+		rewrite * /+not-found.html
+		file_server
+	}
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@temply/hooks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": { "typecheck": "tsc -p tsconfig.json" },
+  "dependencies": {
+    "@temply/api-client": "0.1.0",
+    "@temply/contracts": "0.1.0"
+  },
+  "peerDependencies": { "react": "^19.3.0" },
+  "devDependencies": { "@types/react": "~19.3.0" }
+}

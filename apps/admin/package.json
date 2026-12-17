@@ -1,0 +1,11 @@
+{
+  "name": "@temply/admin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@temply/design-tokens": "0.1.0" },
+  "scripts": {
+    "dev": "node --watch src/start.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

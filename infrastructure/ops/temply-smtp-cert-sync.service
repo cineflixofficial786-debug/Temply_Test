@@ -1,0 +1,17 @@
+[Unit]
+Description=Sync the Caddy mail.temply.top certificate to the SMTP listener
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/temply-prod/cert-sync.env
+ExecStart=/usr/local/sbin/sync-caddy-smtp-cert.sh
+User=root
+Group=root
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=read-only
+ProtectSystem=strict
+ReadWritePaths=/home/ubuntu/temply-prod/shared/smtp-tls /run/lock /run/docker.sock
+

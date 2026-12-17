@@ -1,0 +1,11 @@
+# Security and privacy
+Threat model boundaries: browser/native → API → database/private bytes; SMTP/provider → durable queue → parser; admin → protected operations. Enforce object-level authorization for every inbox/message/attachment/event; session hashes, high entropy, expiry and revocation, secure cookie/CSRF, CORS allowlist, TLS, no-store for private content. Separate admin strong auth, roles, rate limits and auditable exceptions; aggregate metrics only by default. No hardcoded admin password.
+
+## Untrusted mail
+Sanitize HTML with maintained library and isolate rendering; strip scripts, events, forms, frames, dangerous SVG/protocols. Block remote images by default; do not automatically fetch. Any image proxy requires SSRF protections including private networks/DNS rebinding, time/size bounds, allowed protocols. Safe links, no mail-sourced instructions. Attachment size/count/type/signature validation, private bytes, safe filenames and content disposition, quarantine/scanning policy; no executable opening or unbounded decompression. Deny unauthorized downloads; enforce expiry. OTP detection deterministic and context-aware; no external AI processing in MVP.
+
+## Abuse and retention
+Per-session/IP proportionate quotas, bounded connections and worker jobs, spam/relay prevention, storage limits, backpressure; no restriction evasion. Server expiry, deletion and revocation; cleanup DB, storage, temporary jobs and backup lifecycle. Production lifetime and extension/reuse limits need owner approval. Explain backups separately; no unverified permanent deletion/anonymity/E2EE claims. Avoid important accounts/recovery. Logs omit bodies, OTPs, token secrets and sensitive filenames; analytics aggregate only. No credentials in Git/public env/bundles.
+
+## Required negative tests
+Cross-session IDs and attachment access, expired/revoked auth, forged/replayed ingress, unsafe HTML, remote tracking default, SSRF if proxy exists, oversized mail and attachment abuse, duplicate retry, relay refusal, rate limits, public cache/index exposure, admin authorization. Release blocks on unresolved critical/high vulnerabilities; record actual test evidence and approved exceptions. Privacy and store disclosures require real data handling facts and owner/legal approval.

@@ -1,0 +1,41 @@
+(temply_public_web) {
+	@admin path /api/admin /api/admin/*
+	respond @admin 404
+	header X-Content-Type-Options nosniff
+	header Referrer-Policy strict-origin-when-cross-origin
+	@utility path /inbox /inbox/ /inbox.html
+	header @utility X-Robots-Tag "noindex, nofollow"
+	header @utility Cache-Control "private, no-store"
+
+	handle /api/v1/* {
+		reverse_proxy api:3001 {
+			flush_interval -1
+		}
+	}
+
+	handle {
+		root * /var/www/temply
+		try_files {path} {path}.html {path}/index.html =404
+		file_server
+	}
+
+	handle_errors 404 {
+		root * /var/www/temply
+		rewrite * /+not-found.html
+		file_server
+	}
+}
+
+temply.top {
+	import temply_public_web
+}
+
+www.temply.top {
+	redir https://temply.top{uri} permanent
+}
+
+# Caddy must manage this hostname so its HTTP-01 certificate can be synced
+# narrowly to the SMTP listener. SMTP never serves this HTTP response.
+mail.temply.top {
+	respond "Not found" 404
+}

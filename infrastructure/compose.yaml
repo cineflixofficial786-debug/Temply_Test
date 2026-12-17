@@ -1,0 +1,194 @@
+name: temply
+
+x-runtime: &runtime
+  image: temply-runtime:local
+  build:
+    context: ..
+    dockerfile: infrastructure/Dockerfile
+    target: runtime
+  init: true
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  tmpfs: [/tmp]
+  restart: unless-stopped
+  logging:
+    driver: local
+    options: { max-size: 10m, max-file: "3" }
+
+x-worker: &worker
+  DATABASE_URL: ${DATABASE_URL:?Set a restricted runtime database URL}
+  TEMPLY_ATTACHMENT_ROOT: /var/lib/temply/attachments
+
+services:
+  db:
+    image: postgres:18.7-bookworm
+    restart: unless-stopped
+    cpus: 0.55
+    mem_limit: 1200m
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-temply}
+      POSTGRES_USER: ${POSTGRES_USER:-temply_owner}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a database bootstrap password}
+    volumes: [database:/var/lib/postgresql]
+    networks: [database]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      interval: 10s
+      timeout: 4s
+      retries: 10
+    logging:
+      driver: local
+      options: { max-size: 10m, max-file: "3" }
+
+  migrate:
+    <<: *runtime
+    restart: "no"
+    cpus: 0.35
+    mem_limit: 256m
+    command: [node, apps/api/src/db/migrate-cli.ts]
+    environment:
+      DATABASE_URL: ${MIGRATION_DATABASE_URL:?Set a separate migration database URL}
+    networks: [database]
+    depends_on:
+      db: { condition: service_healthy }
+
+  api:
+    <<: *runtime
+    cpus: 0.35
+    mem_limit: 320m
+    command: [node, apps/api/src/start.ts]
+    environment:
+      <<: *worker
+      API_HOST: 0.0.0.0
+      TEMPLY_WEB_ORIGIN: ${TEMPLY_WEB_ORIGIN:?Set the canonical HTTPS web origin}
+      TEMPLY_TRUST_PROXY: ${TEMPLY_PROXY_IP:?Set the Caddy container's static proxy IP}
+      TEMPLY_SESSION_TTL_SECONDS: ${TEMPLY_SESSION_TTL_SECONDS:?Set approved session TTL}
+      TEMPLY_INBOX_TTL_SECONDS: ${TEMPLY_INBOX_TTL_SECONDS:?Set approved inbox TTL}
+      TEMPLY_INBOX_MAX_TTL_SECONDS: ${TEMPLY_INBOX_MAX_TTL_SECONDS:?Set approved maximum TTL}
+      TEMPLY_INBOX_EXTEND_SECONDS: ${TEMPLY_INBOX_EXTEND_SECONDS:?Set approved extension}
+      TEMPLY_ADMIN_ORIGIN: ${TEMPLY_ADMIN_ORIGIN:-}
+      TEMPLY_ADMIN_ISSUER: ${TEMPLY_ADMIN_ISSUER:-}
+      TEMPLY_ADMIN_AUDIENCE: ${TEMPLY_ADMIN_AUDIENCE:-}
+      TEMPLY_ADMIN_JWKS_URL: ${TEMPLY_ADMIN_JWKS_URL:-}
+    networks: [database, gateway]
+    volumes: [attachments:/var/lib/temply/attachments:ro]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:3001/health/ready').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+
+  worker:
+    <<: *runtime
+    cpus: 0.25
+    mem_limit: 320m
+    command: [node, services/mail-ingress/src/worker-start.ts]
+    environment: *worker
+    networks: [database]
+    volumes: [attachments:/var/lib/temply/attachments]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  retention:
+    <<: *runtime
+    cpus: 0.10
+    mem_limit: 192m
+    command: [node, services/mail-ingress/src/retention-start.ts]
+    environment:
+      <<: *worker
+      TEMPLY_ADDRESS_HOLD_SECONDS: ${TEMPLY_ADDRESS_HOLD_SECONDS:?Set approved address hold}
+      TEMPLY_ORPHAN_GRACE_SECONDS: ${TEMPLY_ORPHAN_GRACE_SECONDS:?Set approved orphan grace}
+    networks: [database]
+    volumes: [attachments:/var/lib/temply/attachments]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  web:
+    image: temply-web:local
+    build:
+      context: ..
+      dockerfile: infrastructure/Dockerfile
+      target: web
+    restart: unless-stopped
+    cpus: 0.20
+    mem_limit: 192m
+    environment:
+      TEMPLY_WEB_HOST: ${TEMPLY_WEB_HOST:?Set the approved serving hostname}
+    ports: ["80:80", "443:443", "443:443/udp"]
+    volumes: [caddy-data:/data, caddy-config:/config]
+    networks:
+      gateway:
+        ipv4_address: ${TEMPLY_PROXY_IP:?Set the Caddy container's static proxy IP}
+    depends_on:
+      api: { condition: service_healthy }
+    logging:
+      driver: local
+      options: { max-size: 10m, max-file: "3" }
+
+  smtp:
+    <<: *runtime
+    profiles: [smtp-edge]
+    cpus: 0.25
+    mem_limit: 256m
+    command: [node, services/mail-ingress/src/start.ts]
+    ports: ["25:2525"]
+    environment:
+      <<: *worker
+      TEMPLY_SMTP_EDGE: "true"
+      TEMPLY_SMTP_HOST: ${TEMPLY_SMTP_HOST:-}
+      TEMPLY_SMTP_CERT: /run/smtp/cert.pem
+      TEMPLY_SMTP_KEY: /run/smtp/key.pem
+    volumes:
+      - type: bind
+        source: ${TEMPLY_SMTP_TLS_DIRECTORY:-./inactive-smtp-tls}
+        target: /run/smtp
+        read_only: true
+        bind: { create_host_path: false }
+    networks: [database, smtp-edge]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  admin:
+    <<: *runtime
+    profiles: [admin]
+    cpus: 0.10
+    mem_limit: 160m
+    command: [node, apps/admin/src/start.ts]
+    environment:
+      ADMIN_HOST: 0.0.0.0
+      TEMPLY_ADMIN_ORIGIN: ${TEMPLY_ADMIN_ORIGIN:-}
+      TEMPLY_ADMIN_API_ORIGIN: http://api:3001
+    networks: [gateway]
+    ports: ["127.0.0.1:3002:3002"]
+    depends_on:
+      api: { condition: service_healthy }
+
+  push:
+    <<: *runtime
+    profiles: [push]
+    cpus: 0.10
+    mem_limit: 192m
+    command: [node, services/mail-ingress/src/push-start.ts]
+    environment:
+      <<: *worker
+      TEMPLY_PUSH_ENABLED: ${TEMPLY_PUSH_ENABLED:-false}
+      TEMPLY_EXPO_PUSH_ACCESS_TOKEN: ${TEMPLY_EXPO_PUSH_ACCESS_TOKEN:-}
+    networks: [database, push-egress]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+networks:
+  database: { internal: true }
+  smtp-edge: {}
+  push-egress: {}
+  gateway:
+    ipam:
+      config: [{ subnet: "${TEMPLY_GATEWAY_SUBNET:?Set a conflict-free gateway subnet}" }]
+volumes:
+  database:
+  attachments:
+  caddy-data:
+  caddy-config:

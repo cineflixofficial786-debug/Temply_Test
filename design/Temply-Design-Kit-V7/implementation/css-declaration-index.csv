@@ -1,0 +1,2972 @@
+style_block,condition,selector,property,value,important
+0,,:root,--bg,#F6F5F1,False
+0,,:root,--sand,#E9E3FA,False
+0,,:root,--ink,#1C1A3B,False
+0,,:root,--sub,#5A5770,False
+0,,:root,--cta,#CFC6FF,False
+0,,:root,--coral,#6855FF,False
+0,,:root,--mint,#CABFFF,False
+0,,:root,--deep,#0F0E22,False
+0,,:root,--band,#1C1A3B,False
+0,,:root,--pink,#FFBCF2,False
+0,,:root,--lav,#F0D7FF,False
+0,,:root,--sun,#FFA946,False
+0,,*,box-sizing,border-box,False
+0,,html,scroll-behavior,smooth,False
+0,,html.lenis,scroll-behavior,auto,False
+0, @media (prefers-reduced-motion: reduce),html,scroll-behavior,auto,False
+0,,body,margin,0,False
+0,,body,background,var(--bg),False
+0,,body,color,var(--ink),False
+0,,body,font,"400 16px/1.3 system-ui, Arial, sans-serif",False
+0,,body,-webkit-font-smoothing,antialiased,False
+0,,body,overflow-x,hidden,False
+0,,a,color,inherit,False
+0,,a,text-decoration,none,False
+0,,"h1, h2, h3",font-family,"Georgia, serif",False
+0,,"h1, h2, h3",font-weight,400,False
+0,,"h1, h2, h3",letter-spacing,-1.5px,False
+0,,"h1, h2, h3",margin,0,False
+0,,h2,font-size,"clamp(46px, 6.5vw, 92px)",False
+0,,h2,line-height,.98,False
+0,,"h2 em, h1 em",font-style,italic,False
+0,,h3,font-size,"clamp(30px, 3.4vw, 46px)",False
+0,,h3,line-height,1,False
+0,,h3,letter-spacing,-.8px,False
+0,,p,margin,0,False
+0,,.lead,font,500 20px/1.3 system-ui,False
+0,,.lead,color,var(--sub),False
+0,,.eyebrow,font,500 13px system-ui,False
+0,,.eyebrow,letter-spacing,.12em,False
+0,,.eyebrow,text-transform,uppercase,False
+0,,.eyebrow,opacity,.75,False
+0,,.wrap,width,"min(1200px, calc(100% - 32px))",False
+0,,.wrap,margin,0 auto,False
+0,,.center,text-align,center,False
+0,,svg.lucide,width,18px,False
+0,,svg.lucide,height,18px,False
+0,,.btn,display,inline-flex,False
+0,,.btn,align-items,center,False
+0,,.btn,gap,9px,False
+0,,.btn,background,var(--cta),False
+0,,.btn,color,#1a1a1a,False
+0,,.btn,border,2px solid #1a1a1a,False
+0,,.btn,border-radius,12px,False
+0,,.btn,padding,15px 24px,False
+0,,.btn,font,600 16px system-ui,False
+0,,.btn,cursor,pointer,False
+0,,.btn,transition,"transform .2s, box-shadow .2s",False
+0,,.btn:hover,transform,translateY(-2px),False
+0,,.btn:hover,box-shadow,0 4px 0 #1a1a1a,False
+0,,.btn.sm,padding,9px 14px,False
+0,,.btn.sm,font-size,14px,False
+0,,.btn.sm,border-radius,10px,False
+0,,.top,position,relative,False
+0,,.top,background,var(--band),False
+0,,.top,color,#F5F1FF,False
+0,,.top,text-align,center,False
+0,,.top,padding,11px 48px,False
+0,,.top,font,600 14px system-ui,False
+0,,.top .x,position,absolute,False
+0,,.top .x,right,12px,False
+0,,.top .x,top,50%,False
+0,,.top .x,transform,translateY(-50%),False
+0,,.top .x,background,none,False
+0,,.top .x,border,0,False
+0,,.top .x,color,inherit,False
+0,,.top .x,cursor,pointer,False
+0,,.top .x,padding,6px,False
+0,,.top .x,opacity,.8,False
+0,,.top .x,display,grid,False
+0,,.top .x:hover,opacity,1,False
+0,,.top a,margin-left,14px,False
+0,,.top a,opacity,.85,False
+0,,nav,position,sticky,False
+0,,nav,top,12px,False
+0,,nav,z-index,50,False
+0,,nav,width,"min(940px, calc(100% - 32px))",False
+0,,nav,margin,14px auto 0,False
+0,,nav,display,flex,False
+0,,nav,align-items,center,False
+0,,nav,gap,18px,False
+0,,nav,padding,8px 8px 8px 16px,False
+0,,nav,border-radius,14px,False
+0,,nav,background,"color-mix(in srgb, var(--bg) 88%, transparent)",False
+0,,nav,backdrop-filter,blur(10px),False
+0,,nav,-webkit-backdrop-filter,blur(10px),False
+0,,nav,border,"1px solid color-mix(in srgb, var(--ink) 16%, transparent)",False
+0,,.logo,display,flex,False
+0,,.logo,align-items,center,False
+0,,.logo,gap,8px,False
+0,,.logo,font,"500 25px Georgia, serif",False
+0,,.logo,letter-spacing,-.3px,False
+0,,.logo svg,width,24px,False
+0,,.logo svg,height,32px,False
+0,,.logo svg.wm,width,auto,False
+0,,.logo svg.wm,height,27px,False
+0,,footer .glint,animation,glint 1.8s linear infinite,False
+0,,footer .beat,transform-origin,264px 84px,False
+0,,footer .beat,animation,beat 1.8s ease-in-out infinite,False
+0, @keyframes glint,0%,stroke-dashoffset,10,False
+0, @keyframes glint,"45%, 100%",stroke-dashoffset,-100,False
+0, @keyframes beat,"0%, 12%, 32%, 100%",transform,scaleY(1),False
+0, @keyframes beat,17%,transform,scaleY(1.14),False
+0, @keyframes beat,22%,transform,scaleY(.92),False
+0, @keyframes beat,27%,transform,scaleY(1.07),False
+0, @media (prefers-reduced-motion: reduce),"footer .glint, footer .beat",animation,none,False
+0, @media (prefers-reduced-motion: reduce),footer .glint,display,none,False
+0,,footer svg.word,display,block,False
+0,,footer svg.word,width,"min(100%, 1100px)",False
+0,,footer svg.word,height,auto,False
+0,,footer svg.word,margin,60px auto 0,False
+0,,footer svg.word,overflow,visible,False
+0,,.seg,display,flex,False
+0,,.seg,background,"color-mix(in srgb, var(--ink) 8%, transparent)",False
+0,,.seg,border-radius,10px,False
+0,,.seg,padding,3px,False
+0,,.seg a,font,600 13px system-ui,False
+0,,.seg a,padding,7px 12px,False
+0,,.seg a,border-radius,8px,False
+0,,.seg:not(:has(.pill)) a:first-child,background,var(--bg),False
+0,,.seg:not(:has(.pill)) a:first-child,box-shadow,"0 1px 2px rgba(0,0,0,.08)",False
+0,,.links,margin-left,auto,False
+0,,.links,display,flex,False
+0,,.links,gap,22px,False
+0,,.links,font,500 14px system-ui,False
+0,,nav,transition,"translate .4s cubic-bezier(.3, .7, .3, 1)",False
+0,,nav.away:not(:has(:focus-visible)),translate,0 calc(-100% - 20px),False
+0,,".seg, .links",position,relative,False
+0,,".seg a, .links a",position,relative,False
+0,,".seg a, .links a",z-index,1,False
+0,,.pill,position,absolute,False
+0,,.pill,left,0,False
+0,,.pill,top,3px,False
+0,,.pill,bottom,3px,False
+0,,.pill,border-radius,8px,False
+0,,.pill,background,var(--bg),False
+0,,.pill,box-shadow,"0 1px 2px rgba(0,0,0,.08)",False
+0,,.pill,opacity,0,False
+0,,.pill,transition,"translate .45s cubic-bezier(.3, 1.3, .5, 1), width .45s cubic-bezier(.3, 1.3, .5, 1), opacity .25s",False
+0,,.links .pill,top,-7px,False
+0,,.links .pill,bottom,-7px,False
+0,,.links .pill,margin-left,-11px,False
+0,,.links .pill,padding,0 11px,False
+0,,.links .pill,box-sizing,content-box,False
+0,,.links .pill,box-shadow,none,False
+0,,.links .pill,background,"color-mix(in srgb, var(--ink) 8%, transparent)",False
+0,,.hero,position,relative,False
+0,,.hero,overflow,hidden,False
+0,,.hero,margin-top,-70px,False
+0,,.hero,padding,70px 0 40px,False
+0,,.hero .copy,position,relative,False
+0,,.hero .copy,z-index,3,False
+0,,.hero .copy,text-align,center,False
+0,,.hero .copy,margin-top,34px,False
+0,,.hero .copy,padding,0 16px,False
+0,,.hero h1,margin-top,0,False
+0,,.hero h1,font-size,"clamp(58px, 8.4vw, 108px)",False
+0,,.hero h1,line-height,.94,False
+0,,.hero h1,letter-spacing,-2.5px,False
+0,,.hero h1 em,display,block,False
+0,,.hero .lead,margin,26px auto 0,False
+0,,.hero .lead,max-width,480px,False
+0,,.hero .btns,display,flex,False
+0,,.hero .btns,flex-wrap,wrap,False
+0,,.hero .btns,gap,12px,False
+0,,.hero .btns,justify-content,center,False
+0,,.hero .btns,margin-top,30px,False
+0,,.avail,margin-top,22px,False
+0,,.avail,font-size,13px,False
+0,,.avail,opacity,.65,False
+0,,.flow,position,relative,False
+0,,.flow,height,250px,False
+0,,.flow,margin-top,16px,False
+0,,.flow,z-index,1,False
+0,,.flow > svg,width,100%,False
+0,,.flow > svg,height,100%,False
+0,,.flow > svg,overflow,visible,False
+0,,.flow > svg,display,block,False
+0,,.flow .messy,font,500 21px system-ui,False
+0,,.flow .messy,fill,var(--ink),False
+0,,.flow .messy,opacity,.42,False
+0,,.flow .clean,font,600 17px system-ui,False
+0,,.flow .clean,fill,var(--bg),False
+0,,.ribbon,fill,none,False
+0,,.ribbon,stroke,var(--ink),False
+0,,.ribbon,stroke-width,36,False
+0,,.ribbon,stroke-linecap,round,False
+0,,.capsule,position,absolute,False
+0,,.capsule,left,50%,False
+0,,.capsule,top,calc(50% - 35px),False
+0,,.capsule,width,150px,False
+0,,.capsule,height,70px,False
+0,,.capsule,margin-left,-75px,False
+0,,.capsule,z-index,4,False
+0,,.capsule,border-radius,40px,False
+0,,.capsule::before,content,"""""",False
+0,,.capsule::before,position,absolute,False
+0,,.capsule::before,inset,-5px,False
+0,,.capsule::before,border-radius,45px,False
+0,,.capsule::before,background,"conic-gradient(from var(--a), var(--pink), var(--lav), var(--sun), var(--mint), var(--pink))",False
+0,,.capsule::before,animation,spin 2.2s linear infinite,False
+0,,.capsule .body,position,absolute,False
+0,,.capsule .body,inset,0,False
+0,,.capsule .body,border-radius,40px,False
+0,,.capsule .body,border,2.5px solid #1a1a1a,False
+0,,.capsule .body,overflow,hidden,False
+0,,.capsule .body,background,"linear-gradient(90deg, var(--coral) 0 50%, #fff 50% 100%)",False
+0,,.capsule .body::after,content,"""""",False
+0,,.capsule .body::after,position,absolute,False
+0,,.capsule .body::after,left,50%,False
+0,,.capsule .body::after,top,0,False
+0,,.capsule .body::after,bottom,0,False
+0,,.capsule .body::after,border-left,2.5px solid #1a1a1a,False
+0,,.capsule .face,position,absolute,False
+0,,.capsule .face,inset,0,False
+0,,.capsule .face,display,flex,False
+0,,.capsule .face,align-items,center,False
+0,,.capsule .face,justify-content,center,False
+0,,.capsule .face,gap,15px,False
+0,,.capsule .face i,width,8px,False
+0,,.capsule .face i,height,8px,False
+0,,.capsule .face i,border-radius,50%,False
+0,,.capsule .face i,background,#1a1a1a,False
+0,,.capsule .face i,animation,blink 4s infinite,False
+0,,.capsule .face b,position,absolute,False
+0,,.capsule .face b,top,40px,False
+0,,.capsule .face b,width,16px,False
+0,,.capsule .face b,height,8px,False
+0,,.capsule .face b,border,3px solid #1a1a1a,False
+0,,.capsule .face b,border-top,0,False
+0,,.capsule .face b,border-radius,0 0 12px 12px,False
+0, @keyframes spin,to,--a,360deg,False
+0, @keyframes blink,"0%, 92%, 100%",transform,scaleY(1),False
+0, @keyframes blink,95%,transform,scaleY(.1),False
+0,,.status,position,absolute,False
+0,,.status,left,50%,False
+0,,.status,top,calc(50% - 100px),False
+0,,.status,transform,translateX(-50%),False
+0,,.status,z-index,4,False
+0,,.status,padding,9px 16px,False
+0,,.status,border-radius,30px,False
+0,,.status,background,#fff,False
+0,,.status,border,2px solid #1a1a1a,False
+0,,.status,font,700 14px system-ui,False
+0,,.status,white-space,nowrap,False
+0,,.status,display,flex,False
+0,,.status,align-items,center,False
+0,,.status,gap,8px,False
+0,,.status::before,content,"""""",False
+0,,.status::before,position,absolute,False
+0,,.status::before,inset,-4px,False
+0,,.status::before,z-index,-1,False
+0,,.status::before,border-radius,34px,False
+0,,.status::before,background,"conic-gradient(from var(--a), var(--mint), var(--lav), var(--coral), var(--mint))",False
+0,,.status::before,animation,spin 2.2s linear infinite,False
+0,,.status svg.lucide,width,15px,False
+0,,.status svg.lucide,height,15px,False
+0,,.status .ch,display,inline-block,False
+0,,.status .ch,transition,"transform .35s cubic-bezier(.2,.8,.2,1), opacity .35s",False
+0,,.status .ch.out,transform,translateY(-9px),False
+0,,.status .ch.out,opacity,0,False
+0,,.status .ch.in,transform,translateY(9px),False
+0,,.status .ch.in,opacity,0,False
+0,,.mascot,position,absolute,False
+0,,.mascot,z-index,3,False
+0,,.mascot,right,6%,False
+0,,.mascot,top,300px,False
+0,,.mascot,width,150px,False
+0,,.mascot .arm,transform-origin,108px 96px,False
+0,,.mascot .arm,animation,ring 1.4s ease-in-out infinite,False
+0,,.mascot .eyes,transform-origin,71px 56px,False
+0,,.mascot .eyes,animation,blink 3.6s infinite,False
+0, @keyframes ring,"0%, 100%",transform,rotate(0),False
+0, @keyframes ring,25%,transform,rotate(-14deg),False
+0, @keyframes ring,75%,transform,rotate(10deg),False
+0,,.bubble,position,absolute,False
+0,,.bubble,z-index,3,False
+0,,.bubble,right,calc(6% + 112px),False
+0,,.bubble,top,252px,False
+0,,.bubble,background,#fff,False
+0,,.bubble,border,2px solid #1a1a1a,False
+0,,.bubble,border-radius,16px 16px 4px 16px,False
+0,,.bubble,padding,10px 14px,False
+0,,.bubble,font,600 14px system-ui,False
+0,,.bubble,box-shadow,0 6px 0 #1a1a1a,False
+0,,.bubble small,display,block,False
+0,,.bubble small,font-weight,500,False
+0,,.bubble small,opacity,.7,False
+0,,.note,background,"rgba(255,255,255,.88)",False
+0,,.note,color,#111,False
+0,,.note,border-radius,18px,False
+0,,.note,padding,12px 14px,False
+0,,.note,display,flex,False
+0,,.note,gap,10px,False
+0,,.note,margin-top,10px,False
+0,,.note .ic,width,34px,False
+0,,.note .ic,height,34px,False
+0,,.note .ic,border-radius,9px,False
+0,,.note .ic,background,var(--mint),False
+0,,.note .ic,flex,none,False
+0,,.note .ic,display,grid,False
+0,,.note .ic,place-items,center,False
+0,,.note .ic svg,width,22px,False
+0,,.note .ic svg,height,28px,False
+0,,.note b,font-size,13px,False
+0,,.note b,display,flex,False
+0,,.note b,justify-content,space-between,False
+0,,.note b span,font-weight,400,False
+0,,.note b span,opacity,.55,False
+0,,.note p,font-size,13px,False
+0,,.note p,line-height,1.3,False
+0,,.note p,margin-top,2px,False
+0,,.apps,background,#171432,False
+0,,.apps,color,#F5F1FF,False
+0,,.apps,border-radius,48px,False
+0,,.apps,margin,10px 10px 0,False
+0,,.apps,padding,110px 0 112px,False
+0,,.apps,overflow,hidden,False
+0,,.apps,position,relative,False
+0,,.apps .copy,text-align,center,False
+0,,.apps .copy,padding,0 20px,False
+0,,.apps h2,margin-top,16px,False
+0,,.apps h2,font-size,"clamp(44px, 6vw, 86px)",False
+0,,.apps .lead,color,#DDD5F8,False
+0,,.apps .lead,max-width,540px,False
+0,,.apps .lead,margin,22px auto 0,False
+0,,.stage,position,relative,False
+0,,.stage,height,680px,False
+0,,.stage,margin-top,56px,False
+0,,.stage,display,grid,False
+0,,.stage,place-items,center,False
+0,,.lanes,position,absolute,False
+0,,.lanes,inset,0,False
+0,,.lanes,display,flex,False
+0,,.lanes,flex-direction,column,False
+0,,.lanes,justify-content,center,False
+0,,.lanes,gap,22px,False
+0,,.lanes,mask-image,"linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)",False
+0,,.lanes,-webkit-mask-image,"linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)",False
+0,,.lane .row,display,flex,False
+0,,.lane .row,gap,22px,False
+0,,.lane .row,width,max-content,False
+0,,.lane .row,animation,ticker 50s linear infinite,False
+0,,.lane:nth-child(2) .row,animation-direction,reverse,False
+0,,.lane:nth-child(2) .row,animation-duration,58s,False
+0,,.lane:nth-child(3) .row,animation-duration,44s,False
+0,,.tile,width,92px,False
+0,,.tile,height,92px,False
+0,,.tile,border-radius,24px,False
+0,,.tile,display,grid,False
+0,,.tile,place-items,center,False
+0,,.tile,color,#1C1A3B,False
+0,,.tile,flex,none,False
+0,,.tile,box-shadow,"inset 0 -5px 0 rgba(0,0,0,.12)",False
+0,,.tile svg.lucide,width,40px,False
+0,,.tile svg.lucide,height,40px,False
+0,,.tile svg.lucide,stroke-width,1.8,False
+0,,.phone2,position,relative,False
+0,,.phone2,z-index,2,False
+0,,.phone2,width,310px,False
+0,,.phone2,height,640px,False
+0,,.phone2,border-radius,54px,False
+0,,.phone2,background,#050706,False
+0,,.phone2,padding,11px,False
+0,,.phone2,box-shadow,"0 0 0 2px #2c3531, 0 60px 110px -30px #000, 0 0 140px 20px rgba(159,227,196,.14)",False
+0,,.phone2 .screen,height,100%,False
+0,,.phone2 .screen,border-radius,44px,False
+0,,.phone2 .screen,overflow,hidden,False
+0,,.phone2 .screen,position,relative,False
+0,,.phone2 .screen,padding,62px 12px 12px,False
+0,,.phone2 .screen,background,"radial-gradient(120% 70% at 15% 0%, #2f7a68 0, transparent 60%), radial-gradient(90% 60% at 100% 100%, rgba(255,138,107,.45) 0, transparent 60%), #0F0E22",False
+0,,.island,position,absolute,False
+0,,.island,top,12px,False
+0,,.island,left,50%,False
+0,,.island,width,100px,False
+0,,.island,height,30px,False
+0,,.island,margin-left,-50px,False
+0,,.island,border-radius,20px,False
+0,,.island,background,#000,False
+0,,.lock .time,text-align,center,False
+0,,.lock .time,font,300 78px/1 system-ui,False
+0,,.lock .time,letter-spacing,-3px,False
+0,,.lock .time,color,#fff,False
+0,,.lock .date,text-align,center,False
+0,,.lock .date,font,500 15px system-ui,False
+0,,.lock .date,color,#D8EBE3,False
+0,,.lock .date,margin,8px 0 24px,False
+0,,.pnote,background,"rgba(255,255,255,.93)",False
+0,,.pnote,color,#111,False
+0,,.pnote,border-radius,20px,False
+0,,.pnote,overflow,hidden,False
+0,,.pnote,margin-bottom,9px,False
+0,,.pnote .in,padding,12px 13px,False
+0,,.pnote .in,display,flex,False
+0,,.pnote .in,gap,10px,False
+0,,.pnote .ic,width,36px,False
+0,,.pnote .ic,height,36px,False
+0,,.pnote .ic,border-radius,10px,False
+0,,.pnote .ic,flex,none,False
+0,,.pnote .txt,flex,1,False
+0,,.pnote b,display,flex,False
+0,,.pnote b,justify-content,space-between,False
+0,,.pnote b,font,700 11px system-ui,False
+0,,.pnote b,letter-spacing,.06em,False
+0,,.pnote b,opacity,.55,False
+0,,.pnote p,font,500 14px/1.3 system-ui,False
+0,,.pnote p,margin-top,3px,False
+0,,.pnote .acts,display,flex,False
+0,,.pnote .acts,gap,6px,False
+0,,.pnote .acts,margin-top,9px,False
+0,,.pnote .acts span,font,600 12px system-ui,False
+0,,.pnote .acts span,padding,6px 10px,False
+0,,.pnote .acts span,border-radius,9px,False
+0,,.pnote .acts span,background,var(--ink),False
+0,,.pnote .acts span,color,#fff,False
+0,,.pnote .acts span + span,background,"rgba(0,0,0,.07)",False
+0,,.pnote .acts span + span,color,#111,False
+0,,.pnote + .pnote .acts,display,none,False
+0,,.pnote + .pnote,opacity,.82,False
+0,,.trust,display,flex,False
+0,,.trust,align-items,center,False
+0,,.trust,justify-content,center,False
+0,,.trust,gap,12px,False
+0,,.trust,margin-top,64px,False
+0,,.trust .mini,width,44px,False
+0,,.trust .mini,height,57px,False
+0,,.trust .eyebrow,opacity,.7,False
+0,,.apps .marquee .track span,font,600 25px system-ui,False
+0,,.apps .marquee .track span,letter-spacing,-.4px,False
+0,,.apps .marquee .track span,gap,10px,False
+0,,.brand,display,inline-block,False
+0,,.brand,width,24px,False
+0,,.brand,height,24px,False
+0,,.brand,background,currentColor,False
+0,,.brand,-webkit-mask,var(--i) center / contain no-repeat,False
+0,,.brand,mask,var(--i) center / contain no-repeat,False
+0,,.btn .brand,width,19px,False
+0,,.btn .brand,height,19px,False
+0,,.btn .brand,margin-right,-2px,False
+0,,.apps .marquee .track svg.lucide,width,24px,False
+0,,.apps .marquee .track svg.lucide,height,24px,False
+0,,".off, .off *",animation-play-state,paused,True
+0,,".lane .row, .marquee .track",will-change,transform,False
+0,,svg[data-rig],overflow,visible,False
+0,,svg[data-rig] .m-blink,transform-origin,71px 56px,False
+0,,svg[data-rig] .m-blink,animation,blink 3.6s infinite,False
+0,,.calm .m-bell,animation,none,True
+0,,svg[data-rig] .m-bell,transform-origin,129px 60px,False
+0,,svg[data-rig] .m-bell,animation,ring 1.4s ease-in-out infinite,False
+0,,.walking .m-legL,transform-origin,56px 156px,False
+0,,.walking .m-legL,animation,stride .7s ease-in-out infinite,False
+0,,.walking .m-legR,transform-origin,84px 156px,False
+0,,.walking .m-legR,animation,stride .7s ease-in-out -.35s infinite,False
+0,,.walking .m-armL,transform-origin,34px 104px,False
+0,,.walking .m-armL,animation,stride .7s ease-in-out -.35s infinite,False
+0,,.walking .m-armR,transform-origin,106px 96px,False
+0,,.walking .m-armR,animation,sway .7s ease-in-out infinite,False
+0,,.walking .m-all,animation,bob .175s ease-in-out infinite alternate,False
+0,,.walking .m-body,transform-origin,70px 160px,False
+0,,.walking .m-body,animation,step .35s ease-in-out infinite,False
+0, @keyframes stride,"0%, 100%",transform,rotate(26deg),False
+0, @keyframes stride,50%,transform,rotate(-26deg),False
+0, @keyframes sway,"0%, 100%",transform,rotate(-12deg),False
+0, @keyframes sway,50%,transform,rotate(9deg),False
+0, @keyframes bob,from,transform,translateY(2px),False
+0, @keyframes bob,to,transform,translateY(-5px),False
+0, @keyframes step,"0%, 100%",transform,"rotate(4deg) scale(1.03, .96)",False
+0, @keyframes step,50%,transform,"rotate(4deg) scale(.98, 1.03)",False
+0,,.marquee,overflow,hidden,False
+0,,.marquee,margin-top,24px,False
+0,,.marquee,mask-image,"linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)",False
+0,,.marquee .track,display,flex,False
+0,,.marquee .track,gap,52px,False
+0,,.marquee .track,width,max-content,False
+0,,.marquee .track,animation,ticker 40s linear infinite,False
+0,,.marquee .track span,display,inline-flex,False
+0,,.marquee .track span,align-items,center,False
+0,,.marquee .track span,gap,10px,False
+0,,.marquee .track span,font,600 22px system-ui,False
+0,,.marquee .track span,white-space,nowrap,False
+0,,.marquee .track span,opacity,.9,False
+0, @keyframes ticker,to,transform,translateX(-50%),False
+0,,.speed2,position,relative,False
+0,,.speed2,z-index,1,False
+0,,.speed2,background,var(--ink),False
+0,,.speed2,color,#F5F1FF,False
+0,,.speed2,border-radius,48px,False
+0,,.speed2,margin,-48px 10px 0,False
+0,,.speed2,padding,84px 30px 30px,False
+0,,.speed2 .copy,text-align,center,False
+0,,.speed2 h2,font-size,"clamp(44px, 6vw, 86px)",False
+0,,.speed2 .lead,color,#DDD5F8,False
+0,,.speed2 .lead,max-width,560px,False
+0,,.speed2 .lead,margin,14px auto 0,False
+0,,.demo2,max-width,980px,False
+0,,.demo2,margin,30px auto 0,False
+0,,.demo2,text-align,center,False
+0,,.demo2 video,display,block,False
+0,,.demo2 video,width,100%,False
+0,,.demo2 video,aspect-ratio,16 / 9,False
+0,,.demo2 video,border-radius,26px,False
+0,,.demo2 video,border,2px solid #5A5770,False
+0,,.demo2 video,background,#F6F5F1,False
+0,,.demo2 small,display,block,False
+0,,.demo2 small,margin-top,10px,False
+0,,.demo2 small,color,#DDD5F8,False
+0,,.how,position,relative,False
+0,,.how,height,260vh,False
+0,,.how-pin,position,sticky,False
+0,,.how-pin,top,0,False
+0,,.how-pin,height,100vh,False
+0,,.how-pin,display,grid,False
+0,,.how-pin,grid-template-columns,1fr 360px 1fr,False
+0,,.how-pin,align-items,center,False
+0,,.how-pin,gap,56px,False
+0,,.how-pin,padding,0 6%,False
+0,,.how-pin,overflow,hidden,False
+0,,.how-wave,position,absolute,False
+0,,.how-wave,inset,0,False
+0,,.how-wave,width,100%,False
+0,,.how-wave,height,100%,False
+0,,.how-wave,z-index,0,False
+0,,.how-wave path,fill,none,False
+0,,.how-wave path,stroke,var(--sand),False
+0,,.how-wave path,stroke-width,130,False
+0,,.how-wave path,stroke-linecap,round,False
+0,,.how-wave path,opacity,.6,False
+0,,.how-nav,list-style,none,False
+0,,.how-nav,margin,0,False
+0,,.how-nav,padding,0,False
+0,,.how-nav,position,relative,False
+0,,.how-nav,z-index,1,False
+0,,.how-nav,font,"400 21px Georgia, serif",False
+0,,.how-nav li,padding,6px 0 6px 14px,False
+0,,.how-nav li,border-left,"3px solid color-mix(in srgb, var(--ink) 12%, transparent)",False
+0,,.how-nav li,opacity,.45,False
+0,,.how-nav li,transition,"opacity .3s, border-color .3s",False
+0,,.how-nav li,cursor,pointer,False
+0,,.how-nav li.on,opacity,1,False
+0,,.how-nav li.on,border-color,var(--coral),False
+0,,.how-card,position,relative,False
+0,,.how-card,z-index,1,False
+0,,.how-card,height,500px,False
+0,,.how-card,border-radius,22px,False
+0,,.how-card,overflow,hidden,False
+0,,.how-card,color,var(--ink),False
+0,,.how-card,background,#FFFDF6,False
+0,,.how-card,border,2px solid #1a1a1a,False
+0,,.how-card,box-shadow,8px 8px 0 #1a1a1a,False
+0,,.how-card,transform,rotate(-1.2deg),False
+0,,.st,position,absolute,False
+0,,.st,inset,0,False
+0,,.st,padding,24px,False
+0,,.st,opacity,0,False
+0,,.st,transform,translateY(14px),False
+0,,.st,transition,"opacity .45s, transform .45s",False
+0,,.st.on,opacity,1,False
+0,,.st.on,transform,none,False
+0,,.how-text,position,relative,False
+0,,.how-text,z-index,1,False
+0,,.how-text,max-width,330px,False
+0,,.how-text,justify-self,end,False
+0,,.how-text h3,font-size,34px,False
+0,,.how-text p,margin-top,14px,False
+0,,.how-text p,font,500 16px/1.45 system-ui,False
+0,,.how-text p,color,var(--sub),False
+0,,.vf,position,absolute,False
+0,,.vf,left,30px,False
+0,,.vf,right,30px,False
+0,,.vf,top,62px,False
+0,,.vf,height,200px,False
+0,,.vf i,position,absolute,False
+0,,.vf i,width,26px,False
+0,,.vf i,height,26px,False
+0,,.vf i,border,3px solid #1a1a1a,False
+0,,.vf i:nth-child(1),left,0,False
+0,,.vf i:nth-child(1),top,0,False
+0,,.vf i:nth-child(1),border-width,3px 0 0 3px,False
+0,,.vf i:nth-child(1),border-radius,8px 0 0 0,False
+0,,.vf i:nth-child(2),right,0,False
+0,,.vf i:nth-child(2),top,0,False
+0,,.vf i:nth-child(2),border-width,3px 3px 0 0,False
+0,,.vf i:nth-child(2),border-radius,0 8px 0 0,False
+0,,.vf i:nth-child(3),left,0,False
+0,,.vf i:nth-child(3),bottom,0,False
+0,,.vf i:nth-child(3),border-width,0 0 3px 3px,False
+0,,.vf i:nth-child(3),border-radius,0 0 0 8px,False
+0,,.vf i:nth-child(4),right,0,False
+0,,.vf i:nth-child(4),bottom,0,False
+0,,.vf i:nth-child(4),border-width,0 3px 3px 0,False
+0,,.vf i:nth-child(4),border-radius,0 0 8px 0,False
+0,,.strip2,position,absolute,False
+0,,.strip2,left,58px,False
+0,,.strip2,top,86px,False
+0,,.strip2,width,244px,False
+0,,.strip2,height,150px,False
+0,,.strip2,border-radius,16px,False
+0,,.strip2,transform,rotate(-4deg),False
+0,,.strip2,padding,12px 14px,False
+0,,.strip2,background,#E6ECEA,False
+0,,.strip2,border,2px solid #1a1a1a,False
+0,,.strip2,color,#1a1a1a,False
+0,,.strip2 b,font,800 20px system-ui,False
+0,,.strip2 b,color,#D9532E,False
+0,,.strip2 span,display,block,False
+0,,.strip2 span,font,600 11px system-ui,False
+0,,.strip2 .bl,display,grid,False
+0,,.strip2 .bl,grid-template-columns,"repeat(3, 42px)",False
+0,,.strip2 .bl,gap,10px 22px,False
+0,,.strip2 .bl,margin-top,10px,False
+0,,.strip2 .bl i,height,24px,False
+0,,.strip2 .bl i,border-radius,12px,False
+0,,.strip2 .bl i,background,#fff,False
+0,,.strip2 .bl i,border,2px solid #1a1a1a,False
+0,,.strip2 em,position,absolute,False
+0,,.strip2 em,right,12px,False
+0,,.strip2 em,bottom,8px,False
+0,,.strip2 em,font,700 9px system-ui,False
+0,,.strip2 em,font-style,normal,False
+0,,.strip2 em,letter-spacing,.04em,False
+0,,.note,position,absolute,False
+0,,.note,z-index,2,False
+0,,.note,display,inline-flex,False
+0,,.note,align-items,center,False
+0,,.note,gap,5px,False
+0,,.note,padding,6px 11px,False
+0,,.note,background,#FFE7A8,False
+0,,.note,border,2px solid #1a1a1a,False
+0,,.note,border-radius,6px,False
+0,,.note,font,"italic 500 18px Georgia, serif",False
+0,,.note,color,#1a1a1a,False
+0,,.note,box-shadow,3px 3px 0 #1a1a1a,False
+0,,.note svg.lucide,width,15px,False
+0,,.note svg.lucide,height,15px,False
+0,,.note svg.lucide,color,#1F8A5B,False
+0,,.note svg.lucide,stroke-width,3,False
+0,,.n1,right,40px,False
+0,,.n1,top,12px,False
+0,,.n1,transform,rotate(4deg),False
+0,,.n2,left,26px,False
+0,,.n2,top,300px,False
+0,,.n2,transform,rotate(-3deg),False
+0,,.n2,background,#CFF3E2,False
+0,,.n3,right,30px,False
+0,,.n3,top,342px,False
+0,,.n3,transform,rotate(2.5deg),False
+0,,.n3,background,#FFD8CC,False
+0,,.st.on .note,animation,pop .45s backwards,False
+0,,.st.on .n2,animation-delay,.3s,False
+0,,.st.on .n3,animation-delay,.6s,False
+0,,.arrows,position,absolute,False
+0,,.arrows,z-index,1,False
+0,,.arrows,inset,0,False
+0,,.arrows,width,100%,False
+0,,.arrows,height,100%,False
+0,,.arrows,pointer-events,none,False
+0,,.peek,position,absolute,False
+0,,.peek,right,14px,False
+0,,.peek,bottom,-34px,False
+0,,.peek,width,86px,False
+0,,.peek,transform,rotate(-8deg),False
+0,,.tag,position,absolute,False
+0,,.tag,left,22px,False
+0,,.tag,bottom,22px,False
+0,,.tag,display,inline-flex,False
+0,,.tag,align-items,center,False
+0,,.tag,gap,7px,False
+0,,.tag,padding,8px 13px,False
+0,,.tag,border-radius,20px,False
+0,,.tag,background,#fff,False
+0,,.tag,border,2px solid #1a1a1a,False
+0,,.tag,font,700 13px system-ui,False
+0,,.tag,color,#1a1a1a,False
+0,,.tag svg.lucide,width,15px,False
+0,,.tag svg.lucide,height,15px,False
+0,,.speech,position,relative,False
+0,,.speech,margin-top,16px,False
+0,,.speech,background,#fff,False
+0,,.speech,border,2px solid #1a1a1a,False
+0,,.speech,border-radius,20px 20px 20px 4px,False
+0,,.speech,box-shadow,4px 4px 0 #1a1a1a,False
+0,,.speech,padding,16px 18px,False
+0,,.speech,font,600 19px/1.5 system-ui,False
+0,,.speech,color,#1a1a1a,False
+0,,.speech mark,color,inherit,False
+0,,.speech mark,padding,0 2px,False
+0,,.speech mark,border-radius,3px,False
+0,,.speech mark.c1,background,"linear-gradient(100deg, transparent 2%, #FFB49C 4% 94%, transparent 96%) 0 85% / 100% 55% no-repeat",False
+0,,.speech mark.c2,background,"linear-gradient(100deg, transparent 2%, #E4C9FF 4% 94%, transparent 96%) 0 85% / 100% 55% no-repeat",False
+0,,.speech mark.c3,background,"linear-gradient(100deg, transparent 2%, #A9EBCB 4% 94%, transparent 96%) 0 85% / 100% 55% no-repeat",False
+0,,.speech mark.c4,background,"linear-gradient(100deg, transparent 2%, #FFD08A 4% 94%, transparent 96%) 0 85% / 100% 55% no-repeat",False
+0,,.stickers,display,flex,False
+0,,.stickers,flex-wrap,wrap,False
+0,,.stickers,gap,10px,False
+0,,.stickers,margin-top,26px,False
+0,,.stickers span,padding,8px 13px,False
+0,,.stickers span,border,2px solid #1a1a1a,False
+0,,.stickers span,border-radius,12px,False
+0,,.stickers span,font,700 15px system-ui,False
+0,,.stickers span,color,#1a1a1a,False
+0,,.stickers span,box-shadow,3px 3px 0 #1a1a1a,False
+0,,.stickers .c1,background,#FFB49C,False
+0,,.stickers .c1,transform,rotate(-3deg),False
+0,,.stickers .c2,background,#E4C9FF,False
+0,,.stickers .c2,transform,rotate(2deg),False
+0,,.stickers .c3,background,#A9EBCB,False
+0,,.stickers .c3,transform,rotate(-1.5deg),False
+0,,.stickers .c4,background,#FFD08A,False
+0,,.stickers .c4,transform,rotate(3deg),False
+0,,.st.on .stickers span,animation,pop .45s backwards,False
+0,,.st.on .stickers span:nth-child(2),animation-delay,.25s,False
+0,,.st.on .stickers span:nth-child(3),animation-delay,.5s,False
+0,,.st.on .stickers span:nth-child(4),animation-delay,.75s,False
+0, @keyframes pop,from,opacity,0,False
+0, @keyframes pop,from,transform,translateY(8px) scale(.9),False
+0,,.paper,margin-top,8px,False
+0,,.paper,border,2px solid #1a1a1a,False
+0,,.paper,border-radius,14px,False
+0,,.paper,padding,12px 16px 6px,False
+0,,.paper,color,#1a1a1a,False
+0,,.paper,background,"repeating-linear-gradient(#fff 0 43px, #DCE8E2 43px 45px)",False
+0,,.paper h5,margin,0 0 6px,False
+0,,.paper h5,font,"italic 500 22px Georgia, serif",False
+0,,.li,display,flex,False
+0,,.li,align-items,center,False
+0,,.li,gap,10px,False
+0,,.li,height,54px,False
+0,,.li,font,700 15px system-ui,False
+0,,.li b,font,700 12px system-ui,False
+0,,.li b,background,var(--ink),False
+0,,.li b,color,#fff,False
+0,,.li b,border-radius,8px,False
+0,,.li b,padding,5px 7px,False
+0,,.li b,white-space,nowrap,False
+0,,.li small,display,block,False
+0,,.li small,font,500 12px system-ui,False
+0,,.li small,opacity,.6,False
+0,,.box,width,22px,False
+0,,.box,height,22px,False
+0,,.box,flex,none,False
+0,,.box,border,2px solid #1a1a1a,False
+0,,.box,border-radius,6px,False
+0,,.box,display,grid,False
+0,,.box,place-items,center,False
+0,,.box.on,background,var(--mint),False
+0,,.box svg.lucide,width,15px,False
+0,,.box svg.lucide,height,15px,False
+0,,.box svg.lucide,stroke-width,3,False
+0,,.stamp,position,absolute,False
+0,,.stamp,right,22px,False
+0,,.stamp,top,196px,False
+0,,.stamp,transform,rotate(-12deg),False
+0,,.stamp,border,3px solid #D9532E,False
+0,,.stamp,color,#D9532E,False
+0,,.stamp,border-radius,10px,False
+0,,.stamp,padding,6px 12px,False
+0,,.stamp,font,800 15px system-ui,False
+0,,.stamp,letter-spacing,.08em,False
+0,,.stamp,text-transform,uppercase,False
+0,,.stamp,opacity,.9,False
+0,,.st.on .stamp,animation,"stamp .4s .5s backwards cubic-bezier(.2, 1.6, .4, 1)",False
+0, @keyframes stamp,from,opacity,0,False
+0, @keyframes stamp,from,transform,rotate(-12deg) scale(1.8),False
+0,,.cal,position,absolute,False
+0,,.cal,left,24px,False
+0,,.cal,top,262px,False
+0,,.cal,display,flex,False
+0,,.cal,align-items,center,False
+0,,.cal,gap,8px,False
+0,,.cal,background,var(--cta),False
+0,,.cal,color,#1a1a1a,False
+0,,.cal,border,2px solid #1a1a1a,False
+0,,.cal,border-radius,12px,False
+0,,.cal,padding,10px 14px,False
+0,,.cal,font,700 14px system-ui,False
+0,,.cal,box-shadow,3px 3px 0 #1a1a1a,False
+0,,.easy,padding,130px 0 40px,False
+0,,.easy h2,font-size,"clamp(40px, 5.2vw, 72px)",False
+0,,.easy h2,margin-top,14px,False
+0,,.swash,position,relative,False
+0,,.swash,white-space,nowrap,False
+0,,.swash svg,position,absolute,False
+0,,.swash svg,left,-2%,False
+0,,.swash svg,width,104%,False
+0,,.swash svg,bottom,-.1em,False
+0,,.swash svg,height,.26em,False
+0,,.swash svg,overflow,visible,False
+0,,.swash path,fill,none,False
+0,,.swash path,stroke,#C9A6F0,False
+0,,.swash path,stroke-width,4,False
+0,,.swash path,stroke-linecap,round,False
+0,,.easy-grid,display,grid,False
+0,,.easy-grid,grid-template-columns,400px 1fr,False
+0,,.easy-grid,gap,100px,False
+0,,.easy-grid,margin-top,90px,False
+0,,.easy-grid,align-items,start,False
+0,,.easy-demo,position,sticky,False
+0,,.easy-demo,top,30vh,False
+0,,.easy-demo,height,240px,False
+0,,.easy-demo,border-radius,20px,False
+0,,.easy-demo,background,var(--sand),False
+0,,.easy-demo,overflow,hidden,False
+0,,.dm,position,absolute,False
+0,,.dm,inset,0,False
+0,,.dm,display,flex,False
+0,,.dm,flex-direction,column,False
+0,,.dm,align-items,center,False
+0,,.dm,justify-content,center,False
+0,,.dm,gap,12px,False
+0,,.dm,opacity,0,False
+0,,.dm,transition,opacity .45s,False
+0,,.dm.on,opacity,1,False
+0,,.langpill,position,relative,False
+0,,.langpill,z-index,1,False
+0,,.langpill,margin-top,-40px,False
+0,,.langpill,display,flex,False
+0,,.langpill,align-items,center,False
+0,,.langpill,gap,8px,False
+0,,.langpill,background,#fff,False
+0,,.langpill,border-radius,30px,False
+0,,.langpill,padding,12px 14px 12px 18px,False
+0,,.langpill,font,500 14px system-ui,False
+0,,.flag,width,26px,False
+0,,.flag,height,26px,False
+0,,.flag,border-radius,50%,False
+0,,.flag,background,"linear-gradient(90deg, #fff 0 25%, #01411C 25%)",False
+0,,.flag,box-shadow,"0 0 0 1px rgba(0,0,0,.1)",False
+0,,.arcd,position,absolute,False
+0,,.arcd,inset,0,False
+0,,.arcd,width,100%,False
+0,,.arcd,height,100%,False
+0,,.arcd text,font,600 15px system-ui,False
+0,,.arcd text,fill,var(--ink),False
+0,,.hand2,font,"italic 400 30px Georgia, serif",False
+0,,.hand2,transform,rotate(-3deg),False
+0,,.hand2,color,#1a3a8a,False
+0,,.hand2 u,text-decoration-color,#c0392b,False
+0,,.read2,background,#fff,False
+0,,.read2,border-radius,12px,False
+0,,.read2,padding,10px 14px,False
+0,,.read2,font,600 14px system-ui,False
+0,,.dm.on .read2,animation,pop .5s .5s backwards,False
+0,,.week,display,grid,False
+0,,.week,grid-template-columns,"74px repeat(7, 26px)",False
+0,,.week,gap,7px 4px,False
+0,,.week,align-items,center,False
+0,,.week,font,600 12px system-ui,False
+0,,.week b,text-align,center,False
+0,,.week b,opacity,.5,False
+0,,.week b,font-weight,600,False
+0,,.week i,height,18px,False
+0,,.week i,border-radius,6px,False
+0,,.week i,background,"rgba(11,59,54,.07)",False
+0,,.week i.d2,background,"linear-gradient(90deg, var(--coral) 0 46%, transparent 46% 54%, var(--coral) 54%)",False
+0,,.week i.d1,background,var(--sun),False
+0,,.week i.dq,background,transparent,False
+0,,.week i.dq,border,"1.5px dashed rgba(11,59,54,.3)",False
+0,,.pair,display,flex,False
+0,,.pair,align-items,center,False
+0,,.pair,gap,10px,False
+0,,.pair span,background,#fff,False
+0,,.pair span,border-radius,12px,False
+0,,.pair span,padding,10px 12px,False
+0,,.pair span,font,600 14px system-ui,False
+0,,.pair small,display,block,False
+0,,.pair small,font-weight,500,False
+0,,.pair small,opacity,.6,False
+0,,.warn,display,flex,False
+0,,.warn,align-items,center,False
+0,,.warn,gap,7px,False
+0,,.warn,background,var(--coral),False
+0,,.warn,color,#1a1a1a,False
+0,,.warn,border-radius,12px,False
+0,,.warn,padding,9px 13px,False
+0,,.warn,font,600 13px system-ui,False
+0,,.dm.on .warn,animation,pop .5s .4s backwards,False
+0,,.fam,display,flex,False
+0,,.fam,flex-direction,column,False
+0,,.fam,gap,8px,False
+0,,.fam,width,260px,False
+0,,.fam span,display,grid,False
+0,,.fam span,grid-template-columns,30px 1fr,False
+0,,.fam span,column-gap,10px,False
+0,,.fam span,background,#fff,False
+0,,.fam span,border-radius,12px,False
+0,,.fam span,padding,8px 12px,False
+0,,.fam span,font,600 14px system-ui,False
+0,,.fam span i,grid-row,span 2,False
+0,,.fam span i,width,30px,False
+0,,.fam span i,height,30px,False
+0,,.fam span i,border-radius,50%,False
+0,,.fam span i,background,var(--mint),False
+0,,.fam span i,display,grid,False
+0,,.fam span i,place-items,center,False
+0,,.fam span i,font-style,normal,False
+0,,.fam span i,align-self,center,False
+0,,.fam span:nth-child(2) i,background,var(--lav),False
+0,,.fam span:nth-child(3) i,background,var(--cta),False
+0,,.fam small,font-weight,500,False
+0,,.fam small,opacity,.6,False
+0,,.fam small,font-size,12px,False
+0,,.ef,min-height,44vh,False
+0,,.ef,display,flex,False
+0,,.ef,flex-direction,column,False
+0,,.ef,justify-content,center,False
+0,,.ef,max-width,470px,False
+0,,.ef,opacity,.3,False
+0,,.ef,transition,opacity .4s,False
+0,,.ef.on,opacity,1,False
+0,,.ef h3,font-size,40px,False
+0,,.ef p,margin-top,14px,False
+0,,.ef p,font,500 16px/1.45 system-ui,False
+0,,.ef p,color,var(--sub),False
+0,,.trust2,display,grid,False
+0,,.trust2,grid-template-columns,1fr 1.2fr auto,False
+0,,.trust2,gap,40px,False
+0,,.trust2,align-items,center,False
+0,,.trust2,background,var(--sand),False
+0,,.trust2,border-radius,26px,False
+0,,.trust2,padding,44px 50px,False
+0,,.trust2,margin-top,90px,False
+0,,.trust2 h3,font-size,40px,False
+0,,.trust2 h3 em,display,block,False
+0,,.trust2 p,font,500 15px/1.5 system-ui,False
+0,,.trust2 p,color,var(--sub),False
+0,,.trust2 p,max-width,380px,False
+0,,.seals,display,flex,False
+0,,.seals,gap,12px,False
+0,,.seals span,width,104px,False
+0,,.seals span,height,104px,False
+0,,.seals span,border-radius,50%,False
+0,,.seals span,border,1.5px solid var(--ink),False
+0,,.seals span,display,flex,False
+0,,.seals span,flex-direction,column,False
+0,,.seals span,align-items,center,False
+0,,.seals span,justify-content,center,False
+0,,.seals span,gap,5px,False
+0,,.seals span,text-align,center,False
+0,,.seals span,font,600 12px/1.2 system-ui,False
+0,,.seals span,box-shadow,"inset 0 0 0 5px var(--sand), inset 0 0 0 6.5px color-mix(in srgb, var(--ink) 35%, transparent)",False
+0,,.foryou2,margin,40px 10px 0,False
+0,,.foryou2,padding,100px 6% 100px,False
+0,,.foryou2,border-radius,48px,False
+0,,.foryou2,background,var(--ink),False
+0,,.foryou2,color,#F5F1FF,False
+0,,.foryou2,display,grid,False
+0,,.foryou2,grid-template-columns,1.1fr .9fr,False
+0,,.foryou2,gap,70px,False
+0,,.foryou2,align-items,center,False
+0,,.foryou2 h2,margin-top,14px,False
+0,,.foryou2 h2,font-size,"clamp(44px, 5.6vw, 80px)",False
+0,,.foryou2 .lead,color,#DDD5F8,False
+0,,.foryou2 .lead,margin-top,16px,False
+0,,.foryou2 .lead,max-width,460px,False
+0,,.tags2,display,flex,False
+0,,.tags2,flex-wrap,wrap,False
+0,,.tags2,gap,10px,False
+0,,.tags2,margin-top,34px,False
+0,,.tags2,max-width,580px,False
+0,,.tags2 button,display,inline-flex,False
+0,,.tags2 button,align-items,center,False
+0,,.tags2 button,gap,8px,False
+0,,.tags2 button,padding,10px 16px,False
+0,,.tags2 button,border-radius,30px,False
+0,,.tags2 button,cursor,pointer,False
+0,,.tags2 button,font,600 15px system-ui,False
+0,,.tags2 button,color,#F5F1FF,False
+0,,.tags2 button,background,transparent,False
+0,,.tags2 button,border,"1.5px solid rgba(255,255,255,.28)",False
+0,,.tags2 button,transition,"background .2s, color .2s, border-color .2s",False
+0,,.tags2 button svg.lucide,width,16px,False
+0,,.tags2 button svg.lucide,height,16px,False
+0,,.tags2 button:hover,border-color,#F5F1FF,False
+0,,.tags2 button.on,background,#FFFDF6,False
+0,,.tags2 button.on,color,#1a1a1a,False
+0,,.tags2 button.on,border-color,#1a1a1a,False
+0,,.tags2 button.on,box-shadow,3px 3px 0 #1a1a1a,False
+0,,.fy-card,position,relative,False
+0,,.fy-card,overflow,hidden,False
+0,,.fy-card,min-height,420px,False
+0,,.fy-card,padding,30px 30px 34px,False
+0,,.fy-card,border-radius,22px,False
+0,,.fy-card,color,#1a1a1a,False
+0,,.fy-card,background,#FFFDF6,False
+0,,.fy-card,border,2px solid #1a1a1a,False
+0,,.fy-card,box-shadow,8px 8px 0 #000,False
+0,,.fy-card,transform,rotate(1.2deg),False
+0,,.fy-top,display,flex,False
+0,,.fy-top,align-items,center,False
+0,,.fy-top,gap,10px,False
+0,,.fy-ic,width,46px,False
+0,,.fy-ic,height,46px,False
+0,,.fy-ic,border-radius,14px,False
+0,,.fy-ic,border,2px solid #1a1a1a,False
+0,,.fy-ic,display,grid,False
+0,,.fy-ic,place-items,center,False
+0,,.fy-ic,background,var(--mint),False
+0,,.fy-ic svg.lucide,width,24px,False
+0,,.fy-ic svg.lucide,height,24px,False
+0,,.fy-chip,font,700 12px system-ui,False
+0,,.fy-chip,letter-spacing,.1em,False
+0,,.fy-chip,text-transform,uppercase,False
+0,,.fy-chip,opacity,.6,False
+0,,.fy-card h3,margin-top,20px,False
+0,,.fy-card h3,font-size,40px,False
+0,,.fy-card h3,color,var(--ink),False
+0,,.fy-card p,margin-top,12px,False
+0,,.fy-card p,font,500 17px/1.45 system-ui,False
+0,,.fy-card p,color,var(--sub),False
+0,,.fy-card p,max-width,400px,False
+0,,.fy-note,display,inline-flex,False
+0,,.fy-note,align-items,center,False
+0,,.fy-note,gap,8px,False
+0,,.fy-note,margin,22px 0 26px,False
+0,,.fy-note,padding,8px 12px,False
+0,,.fy-note,background,#FFE7A8,False
+0,,.fy-note,border,2px solid #1a1a1a,False
+0,,.fy-note,border-radius,6px,False
+0,,.fy-note,box-shadow,3px 3px 0 #1a1a1a,False
+0,,.fy-note,transform,rotate(-1.5deg),False
+0,,.fy-note,font,"italic 500 18px Georgia, serif",False
+0,,.fy-note b,font,700 12px system-ui,False
+0,,.fy-note b,font-style,normal,False
+0,,.fy-note b,background,var(--ink),False
+0,,.fy-note b,color,#fff,False
+0,,.fy-note b,border-radius,7px,False
+0,,.fy-note b,padding,4px 7px,False
+0,,.fy-card .btn,display,flex,False
+0,,.fy-card .btn,width,fit-content,False
+0,,.fy-card .peek,right,22px,False
+0,,.fy-card .peek,bottom,-40px,False
+0,,.fy-card .peek,width,96px,False
+0,,.fy-swap,animation,"fyIn .45s cubic-bezier(.2, .8, .2, 1)",False
+0, @keyframes fyIn,from,opacity,0,False
+0, @keyframes fyIn,from,transform,translateY(10px),False
+0, @keyframes bob,50%,transform,translateY(-10px) rotate(-2deg),False
+0,,.check2,padding,130px 0 60px,False
+0,,.check2,display,grid,False
+0,,.check2,grid-template-columns,1fr 1fr,False
+0,,.check2,gap,80px,False
+0,,.check2,align-items,center,False
+0,,.check2 h2,margin-top,14px,False
+0,,.check2 h2,font-size,"clamp(44px, 5.4vw, 76px)",False
+0,,.check2 .lead,margin-top,18px,False
+0,,.check2 .lead,max-width,500px,False
+0,,.cl,display,grid,False
+0,,.cl,gap,12px,False
+0,,.cl,margin-top,28px,False
+0,,.cl > div,display,flex,False
+0,,.cl > div,align-items,center,False
+0,,.cl > div,gap,12px,False
+0,,.cl > div,font,600 17px system-ui,False
+0,,.cl .ic,width,38px,False
+0,,.cl .ic,height,38px,False
+0,,.cl .ic,flex,none,False
+0,,.cl .ic,border-radius,11px,False
+0,,.cl .ic,border,2px solid #1a1a1a,False
+0,,.cl .ic,display,grid,False
+0,,.cl .ic,place-items,center,False
+0,,.cl .ic,color,#1a1a1a,False
+0,,.cl .ic svg.lucide,width,19px,False
+0,,.cl .ic svg.lucide,height,19px,False
+0,,.honest,display,flex,False
+0,,.honest,gap,10px,False
+0,,.honest,align-items,flex-start,False
+0,,.honest,max-width,500px,False
+0,,.honest,margin,26px 0 28px,False
+0,,.honest,padding,12px 14px,False
+0,,.honest,background,#FFE7A8,False
+0,,.honest,border,2px solid #1a1a1a,False
+0,,.honest,border-radius,8px,False
+0,,.honest,box-shadow,3px 3px 0 #1a1a1a,False
+0,,.honest,transform,rotate(-1deg),False
+0,,.honest,font,500 15px/1.45 system-ui,False
+0,,.honest,color,#1a1a1a,False
+0,,.honest svg.lucide,flex,none,False
+0,,.honest svg.lucide,margin-top,2px,False
+0,,.check2 .btn,display,flex,False
+0,,.check2 .btn,width,fit-content,False
+0,,.deck,position,relative,False
+0,,.deck,height,460px,False
+0,,.deck,overflow-x,clip,False
+0,,.deck,overflow-y,visible,False
+0,,.vc,position,absolute,False
+0,,.vc,left,50%,False
+0,,.vc,top,50%,False
+0,,.vc,width,360px,False
+0,,.vc,height,330px,False
+0,,.vc,margin,-150px 0 0 -180px,False
+0,,.vc,padding,22px,False
+0,,.vc,border-radius,22px,False
+0,,.vc,color,#1a1a1a,False
+0,,.vc,background,#FFFDF6,False
+0,,.vc,border,2px solid #1a1a1a,False
+0,,.vc,box-shadow,8px 8px 0 #1a1a1a,False
+0,,.vc,transition,"transform .7s cubic-bezier(.2, .8, .2, 1)",False
+0,,.vc.p0,z-index,3,False
+0,,.vc.p0,transform,rotate(-2deg),False
+0,,.vc.p1,z-index,2,False
+0,,.vc.p1,transform,"translate(36px, -26px) rotate(5deg)",False
+0,,.vc.p2,z-index,1,False
+0,,.vc.p2,transform,"translate(-32px, -40px) rotate(-8deg)",False
+0,,.pack,position,relative,False
+0,,.pack,height,104px,False
+0,,.pack,border,2px solid #1a1a1a,False
+0,,.pack,border-radius,14px,False
+0,,.pack,background,#fff,False
+0,,.pack,overflow,hidden,False
+0,,.pack,padding,38px 16px 0,False
+0,,.pack::before,content,"""""",False
+0,,.pack::before,position,absolute,False
+0,,.pack::before,left,0,False
+0,,.pack::before,right,0,False
+0,,.pack::before,top,0,False
+0,,.pack::before,height,26px,False
+0,,.pack::before,background,var(--band),False
+0,,.pack::before,border-bottom,2px solid #1a1a1a,False
+0,,.pack b,display,block,False
+0,,.pack b,font,800 26px system-ui,False
+0,,.pack b,letter-spacing,-.5px,False
+0,,.pack span,font,600 13px system-ui,False
+0,,.pack span,opacity,.65,False
+0,,.fd,display,flex,False
+0,,.fd,align-items,center,False
+0,,.fd,gap,9px,False
+0,,.fd,margin-top,16px,False
+0,,.fd,font,600 15px system-ui,False
+0,,.fd svg.lucide,width,20px,False
+0,,.fd svg.lucide,height,20px,False
+0,,.fd svg.lucide,flex,none,False
+0,,.fd svg.lucide,stroke-width,2.5,False
+0,,.fd.g svg,color,#1F8A5B,False
+0,,.fd.a svg,color,#C77C0E,False
+0,,.fd.r svg,color,#D9532E,False
+0,,.vstamp,position,absolute,False
+0,,.vstamp,right,20px,False
+0,,.vstamp,bottom,26px,False
+0,,.vstamp,transform,rotate(-12deg),False
+0,,.vstamp,border,3px solid,False
+0,,.vstamp,border-radius,10px,False
+0,,.vstamp,padding,6px 14px,False
+0,,.vstamp,font,800 20px system-ui,False
+0,,.vstamp,letter-spacing,.1em,False
+0,,.vstamp,text-transform,uppercase,False
+0,,.ok .vstamp,color,#1F8A5B,False
+0,,.careful .vstamp,color,#C77C0E,False
+0,,.stop .vstamp,color,#D9532E,False
+0,,.vc.p0 .vstamp,animation,"stamp .45s .35s backwards cubic-bezier(.2, 1.6, .4, 1)",False
+0,,.check .txt .btn,margin-top,26px,False
+0,,.reviews,margin,40px 10px 0,False
+0,,.reviews,padding,110px 0 80px,False
+0,,.reviews,border-radius,48px,False
+0,,.reviews,background,#171432,False
+0,,.reviews,color,#F5F1FF,False
+0,,.reviews,overflow,hidden,False
+0,,.reviews h2,margin-top,14px,False
+0,,.reviews h2,font-size,"clamp(44px, 5.6vw, 80px)",False
+0,,.reviews h2 em,display,block,False
+0,,.rv-note,margin-top,14px,False
+0,,.rv-note,font,500 13px system-ui,False
+0,,.rv-note,opacity,.5,False
+0,,.collage,position,relative,False
+0,,.collage,width,"min(1200px, calc(100% - 40px))",False
+0,,.collage,height,820px,False
+0,,.collage,margin,70px auto 0,False
+0,,.rv,position,absolute,False
+0,,.rv,margin,0,False
+0,,.rv,padding,26px 26px 22px,False
+0,,.rv,border-radius,28px,False
+0,,.rv,color,#1a1a1a,False
+0,,.rv blockquote,margin,0,False
+0,,.rv blockquote,font,"400 28px/1.15 Georgia, serif",False
+0,,.rv blockquote,letter-spacing,-.3px,False
+0,,.rv figcaption,display,flex,False
+0,,.rv figcaption,align-items,center,False
+0,,.rv figcaption,gap,10px,False
+0,,.rv figcaption,margin-top,22px,False
+0,,.rv figcaption,font,600 14px system-ui,False
+0,,.rv figcaption i,width,40px,False
+0,,.rv figcaption i,height,40px,False
+0,,.rv figcaption i,flex,none,False
+0,,.rv figcaption i,border-radius,50%,False
+0,,.rv figcaption i,border,2px solid #1a1a1a,False
+0,,.rv figcaption i,display,grid,False
+0,,.rv figcaption i,place-items,center,False
+0,,.rv figcaption i,font,"400 20px Georgia, serif",False
+0,,.rv figcaption i,font-style,normal,False
+0,,.rv figcaption i,background,#FFFDF6,False
+0,,.rv small,display,block,False
+0,,.rv small,font-weight,500,False
+0,,.rv small,opacity,.6,False
+0,,.rv small,font-size,12px,False
+0,,.rv .sample,position,absolute,False
+0,,.rv .sample,bottom,32px,False
+0,,.rv .sample,right,22px,False
+0,,.rv .sample,font,700 10px system-ui,False
+0,,.rv .sample,letter-spacing,.1em,False
+0,,.rv .sample,text-transform,uppercase,False
+0,,.rv .sample,padding,4px 8px,False
+0,,.rv .sample,border-radius,6px,False
+0,,.rv .sample,border,1.5px solid currentColor,False
+0,,.rv .sample,opacity,.55,False
+0,,.r1,left,0,False
+0,,.r1,top,0,False
+0,,.r1,width,470px,False
+0,,.r1,background,var(--lav),False
+0,,.r1,transform,rotate(-3deg),False
+0,,.r2,left,510px,False
+0,,.r2,top,90px,False
+0,,.r2,width,330px,False
+0,,.r2,background,#FFFDF6,False
+0,,.r2,transform,rotate(2deg),False
+0,,.r3,right,0,False
+0,,.r3,top,0,False
+0,,.r3,width,320px,False
+0,,.r3,background,var(--sun),False
+0,,.r3,transform,rotate(4deg),False
+0,,.r4,left,40px,False
+0,,.r4,top,470px,False
+0,,.r4,width,360px,False
+0,,.r4,background,var(--mint),False
+0,,.r4,transform,rotate(3deg),False
+0,,.r5,left,450px,False
+0,,.r5,top,520px,False
+0,,.r5,width,400px,False
+0,,.r5,background,var(--pink),False
+0,,.r5,transform,rotate(-2deg),False
+0,,.r6,right,10px,False
+0,,.r6,top,450px,False
+0,,.r6,width,320px,False
+0,,.r6,background,var(--sand),False
+0,,.r6,transform,rotate(-4deg),False
+0,,.stat2 b,display,block,False
+0,,.stat2 b,font,"400 84px/.9 Georgia, serif",False
+0,,.stat2 b,letter-spacing,-2px,False
+0,,.stat2 p,margin-top,12px,False
+0,,.stat2 p,font,500 17px/1.4 system-ui,False
+0,,.stat2 a,display,inline-block,False
+0,,.stat2 a,margin-top,14px,False
+0,,.stat2 a,font,600 12px system-ui,False
+0,,.stat2 a,text-decoration,underline,False
+0,,.stat2 a,opacity,.65,False
+0,,.faq2,padding,120px 0 60px,False
+0,,.faq2 h2,margin-top,14px,False
+0,,.faq2 h2,font-size,"clamp(44px, 5.6vw, 80px)",False
+0,,.faq-box,display,grid,False
+0,,.faq-box,grid-template-columns,1fr 1fr,False
+0,,.faq-box,gap,16px,False
+0,,.faq-box,max-width,880px,False
+0,,.faq-box,margin,44px auto 0,False
+0,,.faq-box,padding,16px,False
+0,,.faq-box,border-radius,28px,False
+0,,.faq-box,background,var(--sand),False
+0,,.faq-box h4,margin,0 12px 12px,False
+0,,.faq-box h4,font,"400 21px Georgia, serif",False
+0,,.faq-q,background,var(--ink),False
+0,,.faq-q,color,#F5F1FF,False
+0,,.faq-q,border-radius,18px,False
+0,,.faq-q,padding,20px 10px 10px,False
+0,,.faq-q,max-height,470px,False
+0,,.faq-q,overflow,auto,False
+0,,.qi,display,block,False
+0,,.qi,width,100%,False
+0,,.qi,text-align,left,False
+0,,.qi,background,none,False
+0,,.qi,border,0,False
+0,,.qi,color,inherit,False
+0,,.qi,cursor,pointer,False
+0,,.qi,font,500 15px/1.35 system-ui,False
+0,,.qi,padding,13px 12px,False
+0,,.qi,border-radius,10px,False
+0,,.qi,transition,background .2s,False
+0, @media (hover: hover),.qi:hover,background,"rgba(255,255,255,.06)",False
+0,,.qi.on,background,"rgba(255,255,255,.15)",False
+0,,.qi p,display,none,False
+0,,.faq-a,padding,20px 12px,False
+0,,.chat,display,flex,False
+0,,.chat,flex-direction,column,False
+0,,.chat,gap,12px,False
+0,,.chat .me,align-self,flex-end,False
+0,,.chat .me,max-width,82%,False
+0,,.chat .me,text-align,right,False
+0,,.chat .me,font,500 14px/1.4 system-ui,False
+0,,.chat .me,color,var(--sub),False
+0,,.chat .bot,align-self,flex-start,False
+0,,.chat .bot,max-width,94%,False
+0,,.chat .bot,padding,13px 15px,False
+0,,.chat .bot,border-radius,16px 16px 16px 4px,False
+0,,.chat .bot,background,#fff,False
+0,,.chat .bot,color,#1a1a1a,False
+0,,.chat .bot,border,2px solid #1a1a1a,False
+0,,.chat .bot,box-shadow,3px 3px 0 #1a1a1a,False
+0,,.chat .bot,font,500 15px/1.45 system-ui,False
+0,,.chat .bot,animation,pop .35s,False
+0,,.chat .ava,width,34px,False
+0,,.chat .ava,height,44px,False
+0,,.dots3 i,display,inline-block,False
+0,,.dots3 i,width,7px,False
+0,,.dots3 i,height,7px,False
+0,,.dots3 i,margin-right,4px,False
+0,,.dots3 i,border-radius,50%,False
+0,,.dots3 i,background,var(--ink),False
+0,,.dots3 i,animation,dot3 1s infinite,False
+0,,.dots3 i:nth-child(2),animation-delay,.15s,False
+0,,.dots3 i:nth-child(3),animation-delay,.3s,False
+0, @keyframes dot3,"0%, 80%, 100%",opacity,.25,False
+0, @keyframes dot3,"0%, 80%, 100%",transform,none,False
+0, @keyframes dot3,40%,opacity,1,False
+0, @keyframes dot3,40%,transform,translateY(-3px),False
+0,,.final2,position,relative,False
+0,,.final2,overflow,hidden,False
+0,,.final2,margin,40px 10px 0,False
+0,,.final2,min-height,700px,False
+0,,.final2,border-radius,48px,False
+0,,.final2,display,grid,False
+0,,.final2,place-items,center,False
+0,,.final2,text-align,center,False
+0,,.final2,color,#fff,False
+0,,.final2 .sky,position,absolute,False
+0,,.final2 .sky,inset,0,False
+0,,.final2 .sky,background,[embedded asset; see original CSS],False
+0,,.final2 .sky::after,content,"""""",False
+0,,.final2 .sky::after,position,absolute,False
+0,,.final2 .sky::after,inset,0,False
+0,,.final2 .sky::after,opacity,.72,False
+0,,.final2 .sky::after,background,"radial-gradient(55% 50% at 24% 30%, rgba(255,169,70,.8), transparent 70%),
+                 radial-gradient(50% 45% at 78% 22%, rgba(255,138,107,.65), transparent 70%), radial-gradient(70% 55% at 50% 95%, rgba(159,227,196,.55), transparent 70%),
+                 linear-gradient(180deg, #2c6a5d, #1b453e)",False
+0,,.final2 .hills,position,absolute,False
+0,,.final2 .hills,left,0,False
+0,,.final2 .hills,bottom,0,False
+0,,.final2 .hills,width,100%,False
+0,,.final2 .hills,height,260px,False
+0,,.final-copy,position,relative,False
+0,,.final-copy,z-index,2,False
+0,,.final-copy,padding,0 20px 130px,False
+0,,.final2 h2,font-size,"clamp(54px, 7.6vw, 112px)",False
+0,,.final2 h2,line-height,.95,False
+0,,.final2 h2,color,#fff,False
+0,,.final2 .lead,margin,22px auto 0,False
+0,,.final2 .lead,max-width,520px,False
+0,,.final2 .lead,color,"rgba(255,255,255,.88)",False
+0,,.final2 .btns,display,flex,False
+0,,.final2 .btns,flex-wrap,wrap,False
+0,,.final2 .btns,gap,12px,False
+0,,.final2 .btns,justify-content,center,False
+0,,.final2 .btns,margin-top,30px,False
+0,,.btn.ghost2,background,"rgba(255,255,255,.12)",False
+0,,.btn.ghost2,color,#fff,False
+0,,.btn.ghost2,border-color,#fff,False
+0,,.btn.ghost2:hover,box-shadow,0 4px 0 #fff,False
+0,,.final2 .avail,margin-top,18px,False
+0,,.final2 .avail,color,#fff,False
+0,,.final2 .avail,opacity,.75,False
+0,,.final2 .walk,position,absolute,False
+0,,.final2 .walk,z-index,1,False
+0,,.final2 .walk,bottom,63px,False
+0,,.final2 .walk,width,110px,False
+0,,.final2 .walk,height,141px,False
+0,,.final2 .walk,animation,walk 18s linear infinite,False
+0, @keyframes walk,from,left,-120px,False
+0, @keyframes walk,to,left,105%,False
+0,,footer,padding,70px 0 30px,False
+0,,.prods,display,grid,False
+0,,.prods,grid-template-columns,1fr 1fr,False
+0,,.prods,gap,16px,False
+0,,.prods,margin,16px 0 54px,False
+0,,.prod,display,flex,False
+0,,.prod,gap,18px,False
+0,,.prod,align-items,stretch,False
+0,,.prod,padding,12px,False
+0,,.prod,border-radius,18px,False
+0,,.prod,background,var(--sand),False
+0,,.prod,transition,transform .2s,False
+0,,.prod:hover,transform,translateY(-2px),False
+0,,.pt,width,150px,False
+0,,.pt,flex,none,False
+0,,.pt,border-radius,12px,False
+0,,.pt,display,grid,False
+0,,.pt,place-items,center,False
+0,,.pt1,background,var(--lav),False
+0,,.pt1 svg,width,58px,False
+0,,.pt1 svg,height,75px,False
+0,,.pt2,background,var(--ink),False
+0,,.mini-stamp,transform,rotate(-12deg),False
+0,,.mini-stamp,border,3px solid var(--mint),False
+0,,.mini-stamp,color,var(--mint),False
+0,,.mini-stamp,border-radius,9px,False
+0,,.mini-stamp,padding,4px 12px,False
+0,,.mini-stamp,font,800 20px system-ui,False
+0,,.mini-stamp,letter-spacing,.1em,False
+0,,.prod > span:last-child,display,flex,False
+0,,.prod > span:last-child,flex-direction,column,False
+0,,.prod > span:last-child,padding,12px 6px 10px 0,False
+0,,.prod b,font,600 18px system-ui,False
+0,,.prod b,display,flex,False
+0,,.prod b,align-items,center,False
+0,,.prod b,gap,8px,False
+0,,.prod .new,font,700 11px system-ui,False
+0,,.prod .new,background,var(--sun),False
+0,,.prod .new,border-radius,6px,False
+0,,.prod .new,padding,3px 7px,False
+0,,.prod small,margin-top,8px,False
+0,,.prod small,font,500 14px/1.45 system-ui,False
+0,,.prod small,color,var(--sub),False
+0,,.prod em,margin-top,auto,False
+0,,.prod em,padding-top,12px,False
+0,,.prod em,display,inline-flex,False
+0,,.prod em,align-items,center,False
+0,,.prod em,gap,4px,False
+0,,.prod em,font,600 14px system-ui,False
+0,,.prod em,font-style,normal,False
+0,,.prod em svg.lucide,width,15px,False
+0,,.prod em svg.lucide,height,15px,False
+0,,footer .cols,display,grid,False
+0,,footer .cols,grid-template-columns,"repeat(4, 1fr)",False
+0,,footer .cols,gap,30px,False
+0,,.made,display,block,False
+0,,.made,margin-top,8px,False
+0,,.made,font,500 13px/1.5 system-ui,False
+0,,.made,opacity,.6,False
+0,,.legal,align-items,center,False
+0,,.gh .brand,width,20px,False
+0,,.gh .brand,height,20px,False
+0,,footer h5,margin,0 0 12px,False
+0,,footer h5,font,600 13px system-ui,False
+0,,footer h5,letter-spacing,.1em,False
+0,,footer h5,text-transform,uppercase,False
+0,,footer h5,opacity,.6,False
+0,,footer .cols a,display,block,False
+0,,footer .cols a,margin,8px 0,False
+0,,footer .cols a,font,500 14px system-ui,False
+0,,.word,font,"400 clamp(110px, 21vw, 320px)/.8 Georgia, serif",False
+0,,.word,letter-spacing,-8px,False
+0,,.word,text-align,center,False
+0,,.word,margin-top,60px,False
+0,,.word,color,var(--ink),False
+0,,.legal,display,flex,False
+0,,.legal,justify-content,space-between,False
+0,,.legal,margin-top,24px,False
+0,,.legal,font-size,13px,False
+0,,.legal,opacity,.7,False
+0,,.reveal,opacity,0,False
+0,,.reveal,transform,translateY(40px),False
+0,,.w-mask,padding,0 .08em .18em,False
+0,,.w-mask,margin,0 -.08em -.18em,False
+0,,.wipe,position,fixed,False
+0,,.wipe,inset,0,False
+0,,.wipe,z-index,150,False
+0,,.wipe,display,grid,False
+0,,.wipe,place-items,center,False
+0,,.wipe,background,var(--ink),False
+0,,.wipe svg,width,"min(240px, 50vw)",False
+0,,.wipe svg,overflow,visible,False
+0,,.wipe path,fill,none,False
+0,,.wipe path,stroke,var(--coral),False
+0,,.wipe path,stroke-width,7,False
+0,,.wipe path,stroke-linecap,round,False
+0,,.wipe path,stroke-linejoin,round,False
+0,,.wipe path,stroke-dasharray,1,False
+0,,.intro,position,fixed,False
+0,,.intro,inset,0,False
+0,,.intro,z-index,200,False
+0,,.intro,display,grid,False
+0,,.intro,place-items,center,False
+0,,.intro,background,var(--bg),False
+0,,.intro,animation,introOut .3s .6s forwards,False
+0,,.intro svg,width,"min(320px, 70vw)",False
+0,,.intro path,stroke-dasharray,1,False
+0,,.intro path,animation,"draw .45s .05s cubic-bezier(.6, 0, .3, 1) backwards",False
+0,,.intro g,animation,fadeIn .3s .25s backwards,False
+0, @keyframes draw,from,stroke-dashoffset,1,False
+0, @keyframes fadeIn,from,opacity,0,False
+0, @keyframes introOut,to,opacity,0,False
+0, @keyframes introOut,to,visibility,hidden,False
+0, @media (max-width: 900px),".links, .seg",display,none,False
+0, @media (max-width: 900px),nav .btn.sm,margin-left,auto,False
+0, @media (max-width: 900px),.foryou2,grid-template-columns,1fr,False
+0, @media (max-width: 900px),.foryou2,gap,40px,False
+0, @media (max-width: 900px),.foryou2,padding,70px 22px,False
+0, @media (max-width: 900px),.foryou2,margin,30px 6px 0,False
+0, @media (max-width: 900px),.foryou2,border-radius,32px,False
+0, @media (max-width: 900px),.fy-card,transform,none,False
+0, @media (max-width: 900px),.stage,height,560px,False
+0, @media (max-width: 900px),.phone2,transform,scale(.84),False
+0, @media (max-width: 900px),.tile,width,72px,False
+0, @media (max-width: 900px),.tile,height,72px,False
+0, @media (max-width: 900px),.tile,border-radius,19px,False
+0, @media (max-width: 900px),.tile svg.lucide,width,32px,False
+0, @media (max-width: 900px),.tile svg.lucide,height,32px,False
+0, @media (max-width: 900px),.apps,margin,10px 6px 0,False
+0, @media (max-width: 900px),.apps,border-radius,32px,False
+0, @media (max-width: 900px),.apps,padding-top,80px,False
+0, @media (max-width: 900px),.how,height,240vh,False
+0, @media (max-width: 900px),.how-pin,grid-template-columns,1fr,False
+0, @media (max-width: 900px),.how-pin,gap,18px,False
+0, @media (max-width: 900px),.how-pin,padding,70px 20px 20px,False
+0, @media (max-width: 900px),.how-pin,align-content,center,False
+0, @media (max-width: 900px),.how-nav,display,none,False
+0, @media (max-width: 900px),.how-card,height,460px,False
+0, @media (max-width: 900px),.how-card,width,100%,False
+0, @media (max-width: 900px),.how-card,max-width,360px,False
+0, @media (max-width: 900px),.how-card,justify-self,center,False
+0, @media (max-width: 900px),.how-text,justify-self,start,False
+0, @media (max-width: 900px),.easy-grid,grid-template-columns,1fr,False
+0, @media (max-width: 900px),.easy-grid,gap,10px,False
+0, @media (max-width: 900px),.easy-grid,margin-top,50px,False
+0, @media (max-width: 900px),.easy-demo,top,80px,False
+0, @media (max-width: 900px),.easy-demo,z-index,2,False
+0, @media (max-width: 900px),.easy-demo,width,100%,False
+0, @media (max-width: 900px),.easy-demo,max-width,400px,False
+0, @media (max-width: 900px),.easy-demo,justify-self,center,False
+0, @media (max-width: 900px),.ef,min-height,40vh,False
+0, @media (max-width: 900px),.trust2,grid-template-columns,1fr,False
+0, @media (max-width: 900px),.trust2,padding,32px 24px,False
+0, @media (max-width: 900px),.check2,grid-template-columns,1fr,False
+0, @media (max-width: 900px),.check2,gap,30px,False
+0, @media (max-width: 900px),.check2,padding,90px 0 40px,False
+0, @media (max-width: 900px),.deck,height,420px,False
+0, @media (max-width: 900px),.vc,width,300px,False
+0, @media (max-width: 900px),.vc,margin-left,-150px,False
+0, @media (max-width: 900px),.collage,height,auto,False
+0, @media (max-width: 900px),.collage,display,grid,False
+0, @media (max-width: 900px),.collage,gap,18px,False
+0, @media (max-width: 900px),.rv,position,relative,False
+0, @media (max-width: 900px),.rv,inset,auto,False
+0, @media (max-width: 900px),.rv,width,auto,False
+0, @media (max-width: 900px),.rv .sample,bottom,auto,False
+0, @media (max-width: 900px),.rv .sample,top,14px,False
+0, @media (max-width: 900px),.reviews,margin,30px 6px 0,False
+0, @media (max-width: 900px),.reviews,border-radius,32px,False
+0, @media (max-width: 900px),.reviews,padding,80px 0,False
+0, @media (max-width: 900px),.faq-box,grid-template-columns,1fr,False
+0, @media (max-width: 900px),.faq-a,display,none,False
+0, @media (max-width: 900px),.faq-q,max-height,none,False
+0, @media (max-width: 900px),.qi.on p,display,block,False
+0, @media (max-width: 900px),.qi.on p,margin-top,10px,False
+0, @media (max-width: 900px),.qi.on p,color,#DDD5F8,False
+0, @media (max-width: 900px),.qi.on p,font-size,14px,False
+0, @media (max-width: 900px),.mascot,right,2%,False
+0, @media (max-width: 900px),.mascot,top,560px,False
+0, @media (max-width: 900px),.mascot,width,90px,False
+0, @media (max-width: 900px),.bubble,display,none,False
+0, @media (max-width: 900px),footer .cols,grid-template-columns,1fr 1fr,False
+0, @media (max-width: 900px),.prods,grid-template-columns,1fr,False
+0, @media (max-width: 900px),.pt,width,96px,False
+0,,html,scroll-padding-top,88px,False
+0,,body,overflow-x,clip,False
+0,,button,font,inherit,False
+0,,"button:focus-visible,a:focus-visible,summary:focus-visible",outline,3px solid #7765ff,False
+0,,"button:focus-visible,a:focus-visible,summary:focus-visible",outline-offset,4px,False
+0,,a:hover,text-decoration,underline,False
+0,,[hidden],display,none,True
+0,,.logo img,width,108px,False
+0,,.logo img,display,block,False
+0,,.logo img,background,var(--ink),False
+0,,.logo img,border-radius,7px,False
+0,,.logo img,padding,4px 7px,False
+0,,.btn,min-height,44px,False
+0,,.btn,justify-content,center,False
+0,,.primary,background,#5b4bff,False
+0,,.primary,color,#fff,False
+0,,.primary,border-color,#241c81,False
+0,,.hero,margin-top,0,False
+0,,.hero,padding,48px 0 0,False
+0,,.hero .copy,margin-top,0,False
+0,,.hero h1 em,color,#5142e9,False
+0,,.hero .avail,margin-top,18px,False
+0,,.flow,height,"clamp(130px,18vw,250px)",False
+0,,.flow,margin-top,16px,False
+0,,.flow .ribbon,stroke,#5b4bff,False
+0,,.flow .ribbon,stroke-width,56,False
+0,,.flow .ribbon,fill,none,False
+0,,.flow .clean,font,700 21px system-ui,False
+0,,.flow svg,overflow,hidden,False
+0,,.hero-mark,position,absolute,False
+0,,.hero-mark,left,50%,False
+0,,.hero-mark,top,52%,False
+0,,.hero-mark,translate,-50% -50%,False
+0,,.hero-mark,width,104px,False
+0,,.hero-mark,background,var(--ink),False
+0,,.hero-mark,padding,10px,False
+0,,.hero-mark,border,2px solid #fff,False
+0,,.hero-mark,border-radius,14px,False
+0,,.hero-mark,box-shadow,0 10px 22px #1c1a3b35,False
+0,,.hero-mark,animation,float 3s ease-in-out infinite,False
+0,,.hero-mark img,display,block,False
+0,,.hero-mark img,width,100%,False
+0, @keyframes float,50%,transform,translateY(-12px) rotate(-4deg),False
+0,,.reveal,opacity,1,False
+0,,.reveal,transform,none,False
+0,,.motion .reveal:not(.shown),opacity,0,False
+0,,.motion .reveal:not(.shown),transform,translateY(34px),False
+0,,.motion .reveal,transition,"opacity .7s,transform .7s cubic-bezier(.2,.65,.25,1)",False
+0,,".motion .hero h1 span,.motion .hero h1 em",display,block,False
+0,,".motion .hero h1 span,.motion .hero h1 em",animation,enter .8s both,False
+0,,.motion .hero h1 em,animation-delay,.12s,False
+0, @keyframes enter,from,opacity,0,False
+0, @keyframes enter,from,transform,translateY(24px),False
+0, @keyframes enter,from,clip-path,inset(0 0 100%),False
+0, @keyframes enter,to,opacity,1,False
+0, @keyframes enter,to,transform,none,False
+0, @keyframes enter,to,clip-path,inset(0),False
+0,,.intro-mark,position,fixed,False
+0,,.intro-mark,z-index,100,False
+0,,.intro-mark,inset,0,False
+0,,.intro-mark,background,var(--ink),False
+0,,.intro-mark,display,grid,False
+0,,.intro-mark,place-items,center,False
+0,,.intro-mark,pointer-events,none,False
+0,,.intro-mark,animation,intro .78s both,False
+0,,.intro-mark img,width,140px,False
+0, @keyframes intro,70%,opacity,1,False
+0, @keyframes intro,to,opacity,0,False
+0, @keyframes intro,to,visibility,hidden,False
+0,,.apps,padding-bottom,75px,False
+0,,.phone2 .screen,background,#f4efff,False
+0,,.phone2 .screen,color,var(--ink),False
+0,,.phone-ui,display,grid,False
+0,,.phone-ui,gap,13px,False
+0,,.phone-ui strong,display,block,False
+0,,".phone-ui small,.demo-panel small",color,var(--sub),False
+0,,".phone-ui small,.demo-panel small",display,block,False
+0,,.address-code,display,block,False
+0,,.address-code,border-radius,9px,False
+0,,.address-code,padding,11px,False
+0,,.address-code,background,#e7dfff,False
+0,,.address-code,color,#332777,False
+0,,.address-code,overflow-wrap,anywhere,False
+0,,.ui-card,background,#fff,False
+0,,.ui-card,color,var(--ink),False
+0,,.ui-card,border,1px solid #ded3fb,False
+0,,.ui-card,border-radius,12px,False
+0,,.ui-card,padding,14px,False
+0,,.phone-title,font,400 35px Georgia,False
+0,,.phone-title,margin,0 0 4px,False
+0,,.phone-ui .ui-card,animation,enter .75s both,False
+0,,.phone-ui .ui-card:nth-of-type(2),animation-delay,.2s,False
+0,,.lanes,display,grid,False
+0,,.lanes,align-content,space-around,False
+0,,.lanes,pointer-events,none,False
+0,,.mail-lane,display,flex,False
+0,,.mail-lane,white-space,nowrap,False
+0,,.mail-lane,gap,24px,False
+0,,.mail-lane,transform,rotate(-9deg),False
+0,,.mail-lane,width,max-content,False
+0,,.mail-lane,color,#cdbfff,False
+0,,.mail-lane,font-size,"clamp(27px,6vw,80px)",False
+0,,.mail-lane,opacity,.4,False
+0,,.mail-lane,animation,drift 18s linear infinite,False
+0, @keyframes drift,to,translate,-32% 0,False
+0,,.speed2,padding-bottom,48px,False
+0,,.demo-panel,max-width,720px,False
+0,,.demo-panel,margin,35px auto 0,False
+0,,.demo-panel,text-align,left,False
+0,,.demo-panel,padding,"clamp(16px,4vw,34px)",False
+0,,.demo-panel,background,#f5efff,False
+0,,.demo-panel,color,var(--ink),False
+0,,.demo-panel,border-radius,23px,False
+0,,.demo-panel p,margin,12px 0,False
+0,,.demo-panel .btn,padding,8px 13px,False
+0,,.demo-actions,display,flex,False
+0,,.demo-actions,flex-wrap,wrap,False
+0,,.demo-actions,gap,8px,False
+0,,.demo-actions,margin-top,12px,False
+0,,".how-nav button,.easy-list button,.faq-q button,.tags2 button",cursor,pointer,False
+0,,.how-nav button,border,0,False
+0,,.how-nav button,background,none,False
+0,,.how-nav button,color,inherit,False
+0,,.how-nav button,text-align,left,False
+0,,.how-nav button,padding,9px 4px,False
+0,,.how-nav button,min-height,44px,False
+0,,.how-card,height,390px,False
+0,,.how-card,background,#ded3ff,False
+0,,.st,display,grid,False
+0,,.st,align-content,center,False
+0,,.st,gap,16px,False
+0,,.st.on,opacity,1,False
+0,,.st.on,transform,none,False
+0,,.st h3,font-size,35px,False
+0,,.how-text p,min-height,3em,False
+0,,.easy-list button,display,block,False
+0,,.easy-list button,width,100%,False
+0,,.easy-list button,text-align,left,False
+0,,.easy-list button,color,inherit,False
+0,,.easy-list button,background,none,False
+0,,.easy-list button,border,0,False
+0,,.easy-demo .dm,padding,25px,False
+0,,.easy-demo .ui-card,width,"min(100%,340px)",False
+0,,.deck .vc,background,#ece4ff,False
+0,,.deck .p0,z-index,3,False
+0,,.deck .p0,transform,rotate(-5deg),False
+0,,.deck .p1,z-index,2,False
+0,,.deck .p1,transform,translateX(22px) rotate(6deg),False
+0,,.deck .p2,z-index,1,False
+0,,.deck .p2,transform,translateX(-22px) rotate(-12deg),False
+0,,.deck .vc,transition,transform .5s,False
+0,,.deck .vc h3,font-size,36px,False
+0,,.deck .vc p,margin,14px 0,False
+0,,.deck-toggle,position,absolute,False
+0,,.deck-toggle,z-index,4,False
+0,,.deck-toggle,bottom,22px,False
+0,,.deck-toggle,left,50%,False
+0,,.deck-toggle,translate,-50% 0,False
+0,,.deck-toggle,white-space,nowrap,False
+0,,.reviews .collage,height,auto,False
+0,,.reviews .collage,display,grid,False
+0,,.reviews .collage,grid-template-columns,"repeat(3,1fr)",False
+0,,.reviews .collage,gap,22px,False
+0,,.reviews .collage,padding,55px 0 20px,False
+0,,.collage .rv,position,relative,False
+0,,.collage .rv,inset,auto,False
+0,,.collage .rv,width,auto,False
+0,,.collage .rv,background,#e9dfff,False
+0,,.collage .rv,min-height,185px,False
+0,,.collage .rv:nth-child(2n),background,#ffe0e9,False
+0,,.collage .rv:nth-child(2n),transform,translateY(15px),False
+0,,.collage .rv:nth-child(3n),background,#dbe9ff,False
+0,,.rv h3,font-size,32px,False
+0,,.rv h3,margin,8px 0,False
+0,,.faq-q details,border-top,1px solid #ffffff35,False
+0,,.faq-q details,padding,9px 8px,False
+0,,.faq-q summary,cursor,pointer,False
+0,,.faq-q summary,padding,7px 4px,False
+0,,.faq-q summary,min-height,44px,False
+0,,.faq-q details p,padding,3px 6px 10px,False
+0,,.enhanced .faq-q details p,display,none,False
+0,,.faq-a .chat,padding,20px,False
+0,,.faq-a .chat,background,#fff,False
+0,,.faq-a .chat,border-radius,16px,False
+0,,.faq-a .chat,min-height,120px,False
+0,,.faq-a .chat,font-size,18px,False
+0,,.final2 .sky,filter,hue-rotate(38deg) brightness(.65),False
+0,,.final2 .final-copy,position,relative,False
+0,,.final2 .final-copy,z-index,2,False
+0,,.final2 .final-copy,padding,22px,False
+0,,.final2 .hills,z-index,1,False
+0,,.foot2 .brand-end,display,block,False
+0,,.foot2 .brand-end,width,"min(70%,650px)",False
+0,,.foot2 .brand-end,margin,50px auto 16px,False
+0,,.foot2 .brand-end,background,var(--ink),False
+0,,.foot2 .brand-end,border-radius,24px,False
+0,,.foot2 .brand-end,padding,12px 24px,False
+0,,.foot2 .legal,justify-content,center,False
+0,,.section-flash,animation,flash .65s,False
+0, @keyframes flash,0%,box-shadow,inset 0 0 0 100vmax #6755ff39,False
+0, @keyframes flash,to,box-shadow,inset 0 0 0 100vmax transparent,False
+0, @media (max-width:900px),.hero,padding-top,35px,False
+0, @media (max-width:900px),.hero h1,font-size,"clamp(48px,10vw,82px)",False
+0, @media (max-width:900px),.how,height,auto,False
+0, @media (max-width:900px),.how,padding,65px 0,False
+0, @media (max-width:900px),.how-pin,position,relative,False
+0, @media (max-width:900px),.how-pin,height,auto,False
+0, @media (max-width:900px),.how-pin,padding,15px 20px,False
+0, @media (max-width:900px),.how-pin,justify-items,center,False
+0, @media (max-width:900px),.how-nav,display,flex,False
+0, @media (max-width:900px),.how-nav,justify-content,center,False
+0, @media (max-width:900px),.how-nav,gap,8px,False
+0, @media (max-width:900px),.how-nav,flex-wrap,wrap,False
+0, @media (max-width:900px),.how-nav li,border-left,0,False
+0, @media (max-width:900px),.how-nav li,border-bottom,3px solid transparent,False
+0, @media (max-width:900px),.how-nav li,padding,0,False
+0, @media (max-width:900px),.how-text,justify-self,center,False
+0, @media (max-width:900px),.how-text,text-align,center,False
+0, @media (max-width:900px),.how-card,height,315px,False
+0, @media (max-width:900px),.easy-demo,z-index,1,False
+0, @media (max-width:900px),.reviews .collage,grid-template-columns,"repeat(2,1fr)",False
+0, @media (max-width:900px),.enhanced .faq-q details p,display,block,False
+0, @media (max-width:900px),.final2,min-height,510px,False
+0, @media (max-width:560px),".hero .lead,.lead",font-size,17px,False
+0, @media (max-width:560px),".apps,.speed2,.reviews,.final2",border-radius,27px,False
+0, @media (max-width:560px),.apps,padding,65px 0 52px,False
+0, @media (max-width:560px),.speed2,padding,65px 14px 29px,False
+0, @media (max-width:560px),.stage,margin-top,14px,False
+0, @media (max-width:560px),.stage,height,525px,False
+0, @media (max-width:560px),.phone2,transform,scale(.8),False
+0, @media (max-width:560px),.phone2 .screen,padding-top,55px,False
+0, @media (max-width:560px),.how-nav,gap,5px,False
+0, @media (max-width:560px),.how-nav button,font-size,17px,False
+0, @media (max-width:560px),.easy,padding-top,74px,False
+0, @media (max-width:560px),.easy-demo,top,10px,False
+0, @media (max-width:560px),.reviews .collage,grid-template-columns,1fr,False
+0, @media (max-width:560px),.reviews .collage,gap,12px,False
+0, @media (max-width:560px),.collage .rv:nth-child(2n),transform,none,False
+0, @media (max-width:560px),.vc,width,"min(270px,80vw)",False
+0, @media (max-width:560px),.vc,margin-left,"calc(min(270px,80vw) / -2)",False
+0, @media (max-width:560px),.final2 .hills,height,150px,False
+0, @media (max-width:560px),.foot2 .cols,grid-template-columns,"repeat(2,1fr)",False
+0, @media (prefers-reduced-motion:reduce),"*,*::before,*::after",animation,none,True
+0, @media (prefers-reduced-motion:reduce),"*,*::before,*::after",transition,none,True
+0, @media (prefers-reduced-motion:reduce),"*,*::before,*::after",scroll-behavior,auto,True
+0, @media (prefers-reduced-motion:reduce),.intro-mark,display,none,False
+0, @media (prefers-reduced-motion:reduce),.motion .reveal:not(.shown),opacity,1,False
+0, @media (prefers-reduced-motion:reduce),.motion .reveal:not(.shown),transform,none,False
+0,,.mail-flow,height,"clamp(164px,20vw,320px)",False
+0,,.mail-flow,margin-top,16px,False
+0,,.mail-flow,position,relative,False
+0,,.mail-flow,overflow,hidden,False
+0,,.mail-flow .flow-art,position,absolute,False
+0,,.mail-flow .flow-art,inset,0,False
+0,,.mail-flow .flow-art,width,100%,False
+0,,.mail-flow .flow-art,height,100%,False
+0,,.mail-flow .flow-art,overflow,hidden,False
+0,,".flow-in-text,.flow-out-text",font,650 19px system-ui,False
+0,,".flow-in-text,.flow-out-text",letter-spacing,.025em,False
+0,,".flow-in-text,.flow-out-text",white-space,pre,False
+0,,.flow-in-text,fill,#5a5770,False
+0,,.flow-in-text,opacity,.61,False
+0,,.flow-out-text,fill,white,False
+0,,.flow-output,fill,none,False
+0,,.flow-output,stroke,#5b4bff,False
+0,,.flow-output,stroke-width,37,False
+0,,.flow-hub,position,absolute,False
+0,,.flow-hub,left,50%,False
+0,,.flow-hub,top,"var(--hub-top,64%)",False
+0,,.flow-hub,translate,-50% -50%,False
+0,,.flow-hub,display,grid,False
+0,,.flow-hub,place-items,center,False
+0,,.flow-capsule,position,relative,False
+0,,.flow-capsule,display,flex,False
+0,,.flow-capsule,align-items,center,False
+0,,.flow-capsule,gap,9px,False
+0,,.flow-capsule,padding,6px 12px 6px 7px,False
+0,,.flow-capsule,border,2px solid #1c1a3b,False
+0,,.flow-capsule,border-radius,22px,False
+0,,.flow-capsule,background,#f6f5f1,False
+0,,.flow-capsule,box-shadow,0 5px 15px #211a4c22,False
+0,,.flow-capsule img,width,32px,False
+0,,.flow-capsule img,height,32px,False
+0,,.flow-capsule img,display,block,False
+0,,.flow-pulse,display,flex,False
+0,,.flow-pulse,gap,3px,False
+0,,.flow-pulse,align-items,center,False
+0,,.flow-pulse,height,23px,False
+0,,.flow-pulse i,width,3px,False
+0,,.flow-pulse i,height,17px,False
+0,,.flow-pulse i,background,#5b4bff,False
+0,,.flow-pulse i,border-radius,4px,False
+0,,.flow-pulse i,transform,scaleY(.55),False
+0,,.flow-playing .flow-pulse i,animation,flow-beat .85s ease-in-out infinite alternate,False
+0,,.flow-pulse i:nth-child(2n),animation-delay,-.4s,False
+0,,.flow-pulse i:nth-child(3n),animation-delay,-.65s,False
+0, @keyframes flow-beat,25%,transform,scaleY(.32),False
+0, @keyframes flow-beat,75%,transform,scaleY(1.07),False
+0,,.flow-event,position,absolute,False
+0,,.flow-event,bottom,calc(100% + 10px),False
+0,,.flow-event,display,grid,False
+0,,.flow-event,place-items,center,False
+0,,.flow-event,pointer-events,none,False
+0,,.flow-event,white-space,nowrap,False
+0,,".flow-word,.flow-badge",grid-area,1/1,False
+0,,".flow-word,.flow-badge",font,700 14px system-ui,False
+0,,.flow-word,opacity,0,False
+0,,.flow-word,color,#1c1a3b,False
+0,,.flow-badge,background,#1c1a3b,False
+0,,.flow-badge,color,white,False
+0,,.flow-badge,border-radius,99px,False
+0,,.flow-badge,padding,6px 12px,False
+0,,".flow-paused .flow-word,.flow-paused .flow-badge,.flow-paused .flow-pulse i",animation-play-state,paused,True
+0,,.flow-playing .flow-word,animation,flow-lift 4.8s both,False
+0,,.flow-playing .flow-badge,animation,flow-resolve 4.8s both,False
+0, @keyframes flow-lift,"0%,13%",opacity,0,False
+0, @keyframes flow-lift,"0%,13%",transform,"translate(-24px,27px) rotate(24deg) scale(.8)",False
+0, @keyframes flow-lift,"26%,40%",opacity,1,False
+0, @keyframes flow-lift,"26%,40%",transform,none,False
+0, @keyframes flow-lift,"49%,100%",opacity,0,False
+0, @keyframes flow-lift,"49%,100%",transform,translateY(-6px),False
+0, @keyframes flow-resolve,"0%,45%",opacity,0,False
+0, @keyframes flow-resolve,"0%,45%",clip-path,inset(0 48% round 99px),False
+0, @keyframes flow-resolve,"0%,45%",transform,scale(.65),False
+0, @keyframes flow-resolve,"56%,81%",opacity,1,False
+0, @keyframes flow-resolve,"56%,81%",clip-path,inset(0 round 99px),False
+0, @keyframes flow-resolve,"56%,81%",transform,scale(1),False
+0, @keyframes flow-resolve,"94%,100%",opacity,0,False
+0, @keyframes flow-resolve,"94%,100%",transform,translateY(-5px),False
+0, @media (max-width:600px),.mail-flow,height,174px,False
+0, @media (max-width:600px),.flow-capsule,padding,4px 8px 4px 5px,False
+0, @media (max-width:600px),.flow-capsule img,width,27px,False
+0, @media (max-width:600px),.flow-capsule img,height,27px,False
+0, @media (max-width:600px),".flow-word,.flow-badge",font-size,12px,False
+0, @media (max-width:600px),.flow-event,bottom,calc(100% + 7px),False
+1,,:root,--cta,#5B4BFF,False
+1,,:root,--coral,#5B4BFF,False
+1,,:root,--mint,#CFC6FF,False
+1,,:root,--sand,#E9E3FA,False
+1,,:root,--ink,#1C1A3B,False
+1,,:root,--bg,#F6F5F1,False
+1,,body,font-family,"system-ui,-apple-system,BlinkMacSystemFont,""Segoe UI"",sans-serif",False
+1,,body,line-height,1.45,False
+1,,"h1,h2,h3",font-family,"Georgia,""Times New Roman"",serif",False
+1,,a.btn:hover,text-decoration,none,False
+1,,.btn,font-weight,650,False
+1,,.btn,letter-spacing,-.015em,False
+1,,.btn.primary,background,#5B4BFF,False
+1,,.btn.primary,color,white,False
+1,,.btn.primary,border-color,#241c81,False
+1,,.btn:not(.primary),background,#E7DFFF,False
+1,,.btn:not(.primary),color,#1C1A3B,False
+1,,.logo img,width,118px,False
+1,,.hero,min-height,660px,False
+1,,.hero,padding-top,65px,False
+1,,.hero h1,font-size,"clamp(52px,8.2vw,112px)",False
+1,,.hero h1,letter-spacing,-.045em,False
+1,,.hero .lead,max-width,535px,False
+1,,.hero .lead,line-height,1.45,False
+1,,.mail-flow,height,290px,False
+1,,.mail-flow,margin-top,30px,False
+1,,.hero-companion,position,absolute,False
+1,,.hero-companion,right,6%,False
+1,,.hero-companion,top,300px,False
+1,,.hero-companion,width,100px,False
+1,,.hero-companion,z-index,2,False
+1,,.hero-companion,animation,companion 3s ease-in-out infinite,False
+1,,.hero-companion img,width,100%,False
+1,,.hero-companion img,border-radius,22px,False
+1,,.hero-companion img,box-shadow,0 10px 24px #1c1a3b24,False
+1,,.companion-bubble,position,absolute,False
+1,,.companion-bubble,right,90px,False
+1,,.companion-bubble,top,-50px,False
+1,,.companion-bubble,background,#fff,False
+1,,.companion-bubble,padding,11px 15px,False
+1,,.companion-bubble,border,1.5px solid var(--ink),False
+1,,.companion-bubble,border-radius,14px 14px 3px 14px,False
+1,,.companion-bubble,box-shadow,3px 4px 0 var(--ink),False
+1,,.companion-bubble,white-space,nowrap,False
+1,,.companion-bubble,font-size,13px,False
+1,,.companion-bubble small,display,block,False
+1,,.companion-bubble small,color,var(--sub),False
+1, @keyframes companion,50%,transform,translateY(-8px) rotate(-3deg),False
+1,,.apps,background,#0F0E22,False
+1,,.apps,padding,110px 0 100px,False
+1,,.apps .stage,height,720px,False
+1,,.apps .stage,margin-top,50px,False
+1,,.lanes,display,flex,False
+1,,.lanes,align-content,normal,False
+1,,.lanes,justify-content,center,False
+1,,.lanes,gap,22px,False
+1,,.lanes,flex-direction,column,False
+1,,.tile,width,88px,False
+1,,.tile,height,88px,False
+1,,.tile,border-radius,23px,False
+1,,.tile,box-shadow,inset 0 -5px 0 #1c1a3b16,False
+1,,.tile svg,width,36px,True
+1,,.tile svg,height,36px,True
+1,,.phone2,width,322px,False
+1,,.phone2,height,655px,False
+1,,.phone2,box-shadow,"0 0 0 2px #4a4563,0 50px 100px -30px #000,0 0 90px #5b4bff38",False
+1,,.phone2 .screen,padding,51px 14px 13px,False
+1,,.phone2 .screen,background,"linear-gradient(155deg,#f8f6ff,#eeebfb)",False
+1,,.phone2 .screen,overflow,hidden,False
+1,,.phone-status,position,absolute,False
+1,,.phone-status,top,17px,False
+1,,.phone-status,left,23px,False
+1,,.phone-status,right,23px,False
+1,,.phone-status,display,flex,False
+1,,.phone-status,justify-content,space-between,False
+1,,.phone-status,font-size,11px,False
+1,,.phone-status,font-weight,700,False
+1,,.phone-status svg,width,13px,False
+1,,.phone-status svg,height,13px,False
+1,,.phone-ui,gap,9px,False
+1,,.phone-top,display,flex,False
+1,,.phone-top,align-items,center,False
+1,,.phone-top,gap,7px,False
+1,,.phone-top img,width,26px,False
+1,,.phone-top img,border-radius,6px,False
+1,,.phone-top strong,font-size,21px,False
+1,,.phone-top>svg,margin-left,auto,False
+1,,.phone-top>svg,color,#5a5770,False
+1,,.phone-kicker,font-size,10px,False
+1,,.phone-kicker,letter-spacing,.09em,False
+1,,.phone-kicker,color,#5a5770,False
+1,,.phone-kicker,font-weight,700,False
+1,,.phone-ui .address-code,font-size,11px,False
+1,,.phone-ui .address-code,padding,12px 8px,False
+1,,.phone-ui .address-code,background,#fff,False
+1,,.phone-ui .address-code,border,1px solid #cfc7ed,False
+1,,".phone-copy,.mini-action",background,#5b4bff,False
+1,,".phone-copy,.mini-action",color,white,False
+1,,".phone-copy,.mini-action",border-radius,8px,False
+1,,".phone-copy,.mini-action",padding,9px 11px,False
+1,,".phone-copy,.mini-action",font-weight,650,False
+1,,".phone-copy,.mini-action",font-size,13px,False
+1,,".phone-copy,.mini-action",text-align,center,False
+1,,".phone-copy,.mini-action",display,flex,False
+1,,".phone-copy,.mini-action",justify-content,center,False
+1,,".phone-copy,.mini-action",align-items,center,False
+1,,".phone-copy,.mini-action",gap,7px,False
+1,,.phone-timer,display,flex,False
+1,,.phone-timer,justify-content,space-between,False
+1,,.phone-timer,font-size,11px,False
+1,,.phone-timer,color,#5a5770,False
+1,,.phone-progress,height,5px,False
+1,,.phone-progress,background,#dcd6f1,False
+1,,.phone-progress,border-radius,8px,False
+1,,.phone-progress,overflow,hidden,False
+1,,.phone-progress i,display,block,False
+1,,.phone-progress i,background,#5b4bff,False
+1,,.phone-progress i,width,76%,False
+1,,.phone-progress i,height,100%,False
+1,,.phone-actions,display,flex,False
+1,,.phone-actions,justify-content,space-around,False
+1,,.phone-actions,padding,9px 0,False
+1,,.phone-actions,border-bottom,1px solid #ded8ef,False
+1,,.phone-actions span,display,grid,False
+1,,.phone-actions span,justify-items,center,False
+1,,.phone-actions span,gap,3px,False
+1,,.phone-actions span,color,#5b4bff,False
+1,,.phone-actions small,font-size,10px,False
+1,,.phone-inbox,display,flex,False
+1,,.phone-inbox,justify-content,space-between,False
+1,,.phone-inbox,align-items,center,False
+1,,.phone-inbox,font-size,12px,False
+1,,.phone-inbox span,color,#5a5770,False
+1,,.phone-mail,display,flex,False
+1,,.phone-mail,gap,9px,False
+1,,.phone-mail,padding,10px 8px,True
+1,,.phone-mail,align-items,flex-start,False
+1,,.avatar,display,grid,False
+1,,.avatar,place-items,center,False
+1,,.avatar,width,30px,False
+1,,.avatar,height,30px,False
+1,,.avatar,border-radius,9px,False
+1,,.avatar,background,#E7DFFF,False
+1,,.avatar,color,#4537bc,False
+1,,.avatar,font-size,13px,False
+1,,.avatar,font-weight,700,False
+1,,.avatar,flex,none,False
+1,,.phone-mail small,font-size,10px,False
+1,,.phone-mail strong,font-size,12px,False
+1,,.phone-mail code,font-size,17px,False
+1,,.phone-mail code,font-weight,700,False
+1,,.phone-bottom,display,flex,False
+1,,.phone-bottom,justify-content,space-around,False
+1,,.phone-bottom,color,#5a5770,False
+1,,.phone-bottom,padding-top,4px,False
+1,,.floating-note,position,absolute,False
+1,,.floating-note,z-index,3,False
+1,,.floating-note,display,flex,False
+1,,.floating-note,align-items,center,False
+1,,.floating-note,gap,12px,False
+1,,.floating-note,background,#fff,False
+1,,.floating-note,color,#1c1a3b,False
+1,,.floating-note,border,1px solid #ddd6f4,False
+1,,.floating-note,border-radius,16px,False
+1,,.floating-note,padding,14px 18px,False
+1,,.floating-note,box-shadow,0 12px 36px #0005,False
+1,,.floating-note,animation,floatnote 4s ease-in-out infinite,False
+1,,.floating-note svg,color,#5b4bff,False
+1,,.floating-note svg,width,24px,False
+1,,.floating-note svg,height,24px,False
+1,,.floating-note small,display,block,False
+1,,.floating-note small,color,#5a5770,False
+1,,.floating-note small,font-size,12px,False
+1,,.fn1,left,calc(50% - 280px),False
+1,,.fn1,top,28%,False
+1,,.fn2,right,calc(50% - 280px),False
+1,,.fn2,bottom,26%,False
+1,,.fn2,animation-delay,-2s,False
+1, @keyframes floatnote,50%,transform,translateY(-8px),False
+1,,.platform-strip,display,flex,False
+1,,.platform-strip,justify-content,center,False
+1,,.platform-strip,flex-wrap,wrap,False
+1,,.platform-strip,gap,30px,False
+1,,.platform-strip,margin,20px auto 0,False
+1,,.platform-strip,color,#c7c1e8,False
+1,,.platform-strip,font-size,15px,False
+1,,.platform-strip span,display,flex,False
+1,,.platform-strip span,align-items,center,False
+1,,.platform-strip span,gap,7px,False
+1,,.speed2,padding-bottom,55px,False
+1,,.demo-panel,max-width,980px,False
+1,,.demo-panel,padding,0,False
+1,,.demo-panel,overflow,hidden,False
+1,,.demo-panel,background,#fff,False
+1,,.demo-panel,border,1px solid #aaa0d4,False
+1,,.demo-panel,box-shadow,0 20px 50px #0002,False
+1,,.browser-bar,display,flex,False
+1,,.browser-bar,justify-content,space-between,False
+1,,.browser-bar,gap,6px,False
+1,,.browser-bar,align-items,center,False
+1,,.browser-bar,padding,13px 20px,False
+1,,.browser-bar,background,#e6e0f3,False
+1,,.browser-bar,color,#5a5770,False
+1,,.browser-bar,font-size,12px,False
+1,,.browser-bar,border-bottom,1px solid #d0c6e7,False
+1,,.browser-bar span,display,flex,False
+1,,.browser-bar span,align-items,center,False
+1,,.browser-bar span,gap,5px,False
+1,,.browser-dots i,width,9px,False
+1,,.browser-dots i,height,9px,False
+1,,.browser-dots i,border-radius,50%,False
+1,,.browser-dots i,background,#a49abf,False
+1,,.demo-inner,padding,"clamp(16px,4vw,42px)",False
+1,,.demo-inner,background,#f6f5f1,False
+1,,.demo-head,display,flex,False
+1,,.demo-head,align-items,center,False
+1,,.demo-head,justify-content,center,False
+1,,.demo-head,gap,10px,False
+1,,.demo-head,font-size,19px,False
+1,,.demo-head,margin-bottom,18px,False
+1,,.demo-head img,width,35px,False
+1,,.demo-inner>.address-code,text-align,center,False
+1,,.demo-inner>.address-code,font-size,"clamp(12px,2vw,20px)",False
+1,,.demo-inner>.address-code,padding,18px,False
+1,,.demo-inner>.address-code,background,#fff,False
+1,,.demo-inner>.address-code,border,1px solid #b5a9e0,False
+1,,.demo-actions,justify-content,center,False
+1,,.demo-actions,margin-bottom,20px,False
+1,,.demo-table,border,1px solid #d9d6cc,False
+1,,.demo-table,border-radius,13px,False
+1,,.demo-table,overflow,hidden,False
+1,,.demo-table,background,#fff,False
+1,,.demo-table-head,display,grid,False
+1,,.demo-table-head,grid-template-columns,1fr 2fr auto,False
+1,,.demo-table-head,background,#1c1a3b,False
+1,,.demo-table-head,color,white,False
+1,,.demo-table-head,padding,12px 16px,False
+1,,.demo-table-head,font-size,13px,False
+1,,.demo-table-head,font-weight,650,False
+1,,.demo-empty,display,grid,False
+1,,.demo-empty,justify-items,center,False
+1,,.demo-empty,gap,8px,False
+1,,.demo-empty,padding,30px 12px,False
+1,,.demo-empty,color,#5a5770,False
+1,,.demo-empty svg,width,44px,False
+1,,.demo-empty svg,height,44px,False
+1,,.demo-empty svg,color,#5b4bff,False
+1,,.demo-empty b,color,#1c1a3b,False
+1,,.demo-table #sample-mail,border,0,False
+1,,.demo-table #sample-mail,border-radius,0,False
+1,,.demo-table #sample-mail,padding,20px,False
+1,,.demo-table #sample-mail code,font-size,25px,False
+1,,.demo-table #sample-mail code,font-weight,700,False
+1,,.demo-panel #demo-status,min-height,1em,False
+1,,.demo-panel #demo-status,margin,6px 0 0,False
+1,,.demo-panel #demo-status,font-size,13px,False
+1,,.how,height,260vh,False
+1,,.how-card,height,500px,False
+1,,.how-card,background,#FFFDF9,False
+1,,.how-card,box-shadow,8px 8px 0 #1c1a3b,False
+1,,.how-card,transform,rotate(-1.2deg),False
+1,,.st,display,flex,False
+1,,.st,flex-direction,column,False
+1,,.st,justify-content,flex-start,False
+1,,.st,gap,12px,False
+1,,.st,padding,28px,False
+1,,.mini-label,font,700 11px system-ui,False
+1,,.mini-label,color,#5a5770,False
+1,,.mini-label,letter-spacing,.13em,False
+1,,.st h3,font-size,40px,False
+1,,.step-object,margin-top,12px,False
+1,,.step-object,border,1.7px solid #1c1a3b,False
+1,,.step-object,border-radius,14px,False
+1,,.step-object,padding,17px 12px,False
+1,,.step-object,background,#fff,False
+1,,.step-object,box-shadow,3px 3px 0 #1c1a3b,False
+1,,.step-object,display,grid,False
+1,,.step-object,gap,10px,False
+1,,.step-object,transform,rotate(-2deg),False
+1,,.step-object img,width,53px,False
+1,,.step-object img,justify-self,center,False
+1,,.step-object small,font-size,12px,False
+1,,.step-object small,color,#5a5770,False
+1,,.step-object code,font-size,12px,False
+1,,.step-object code,overflow-wrap,anywhere,False
+1,,.step-object code,color,#332777,False
+1,,.step-sticker,position,absolute,False
+1,,.step-sticker,font,650 12px system-ui,False
+1,,.step-sticker,display,flex,False
+1,,.step-sticker,align-items,center,False
+1,,.step-sticker,gap,5px,False
+1,,.step-sticker,border,1.5px solid #1c1a3b,False
+1,,.step-sticker,background,#FFE7B6,False
+1,,.step-sticker,border-radius,7px,False
+1,,.step-sticker,padding,8px 10px,False
+1,,.step-sticker,box-shadow,3px 3px 0 #1c1a3b,False
+1,,.ss1,right,18px,False
+1,,.ss1,bottom,101px,False
+1,,.ss1,transform,rotate(4deg),False
+1,,.ss2,left,20px,False
+1,,.ss2,bottom,49px,False
+1,,.ss2,background,#D9EADF,False
+1,,.ss2,transform,rotate(-4deg),False
+1,,.ss3,right,14px,False
+1,,.ss3,bottom,28px,False
+1,,.ss3,background,#E7DFFF,False
+1,,.ss3,transform,rotate(3deg),False
+1,,.card-caption,position,absolute,False
+1,,.card-caption,bottom,13px,False
+1,,.card-caption,font-size,10px,False
+1,,.card-caption,color,#5a5770,False
+1,,.step-arrow,font-size,30px,False
+1,,.step-arrow,text-align,center,False
+1,,.step-arrow,color,#5b4bff,False
+1,,.step-arrow,line-height,1,False
+1,,.step-object.paste,margin,0,False
+1,,.step-object.paste,transform,rotate(2deg),False
+1,,.step-code,font-size,30px,False
+1,,.step-code,font-weight,750,False
+1,,.step-code,letter-spacing,.08em,False
+1,,.step-code,color,#1c1a3b,False
+1,,.st.on .step-object,animation,pop .5s both,False
+1,,.st.on .step-sticker,animation,pop .5s .3s both,False
+1,,.st.on .ss2,animation-delay,.55s,False
+1,,.how-text p,line-height,1.5,False
+1,,.easy,padding-top,110px,False
+1,,.easy,padding-bottom,65px,False
+1,,.easy-grid,gap,90px,False
+1,,.easy-demo,height,320px,False
+1,,.easy-demo,top,28vh,False
+1,,.easy-demo,background,#E9E3FA,False
+1,,.feature-graphic,display,grid,False
+1,,.feature-graphic,justify-items,center,False
+1,,.feature-graphic,gap,12px,False
+1,,.feature-graphic,width,100%,False
+1,,.feature-graphic>svg,width,40px,False
+1,,.feature-graphic>svg,height,40px,False
+1,,.feature-graphic>svg,color,#5b4bff,False
+1,,.feature-graphic .ui-card,display,grid,False
+1,,.feature-graphic .ui-card,gap,12px,False
+1,,.feature-graphic .ui-card,box-shadow,0 5px 20px #1c1a3b15,False
+1,,.feature-graphic code,font-size,13px,False
+1,,.feature-graphic code,overflow-wrap,anywhere,False
+1,,.feature-graphic .step-code,font-size,26px,False
+1,,.easy-list .ef,min-height,40vh,False
+1,,.easy-list .ef,padding,24px 0,False
+1,,.easy-list .ef:not(.on),opacity,.42,False
+1,,.trust2,margin-top,75px,False
+1,,.trust2 .seals span svg,width,24px,False
+1,,.trust2 .seals span svg,height,24px,False
+1,,.trust2 .seals span svg,color,#5b4bff,False
+1,,.seals span,font-size,11px,False
+1,,.foryou2 .fy-card,min-height,430px,False
+1,,.audience-visual,display,flex,False
+1,,.audience-visual,gap,15px,False
+1,,.audience-visual,align-items,center,False
+1,,.audience-visual,padding,18px 12px,False
+1,,.audience-visual,margin-top,22px,False
+1,,.audience-visual,border-radius,12px,False
+1,,.audience-visual,background,#E9E3FA,False
+1,,.audience-icon,background,#5b4bff,False
+1,,.audience-icon,color,#fff,False
+1,,.audience-icon,border-radius,10px,False
+1,,.audience-icon,width,44px,False
+1,,.audience-icon,height,44px,False
+1,,.audience-icon,display,grid,False
+1,,.audience-icon,place-items,center,False
+1,,.audience-icon,flex,none,False
+1,,.audience-visual small,display,block,False
+1,,.audience-visual small,color,#5a5770,False
+1,,.audience-visual small,font-size,12px,False
+1,,.fy-note,font,600 13px system-ui,False
+1,,.fy-note,margin,20px 0,False
+1,,.tags2 button[aria-pressed=true],background,#fff,False
+1,,.tags2 button[aria-pressed=true],color,#1c1a3b,False
+1,,.tags2 button[aria-pressed=true],box-shadow,3px 3px 0 #000,False
+1,,.fy-card .btn,background,#5b4bff,False
+1,,.fy-card .btn,color,white,False
+1,,.fy-card .btn,border-color,#241c81,False
+1,,.check2,gap,70px,False
+1,,.check2 .cl,margin,24px 0,False
+1,,.check2 .honest,font-size,13px,False
+1,,.check2 .honest,line-height,1.4,False
+1,,.check2 .honest svg,flex,none,False
+1,,.deck,height,480px,False
+1,,.deck .vc,height,340px,False
+1,,.deck .vc,background,#FFFDF9,False
+1,,.deck .vc,padding,24px,False
+1,,.deck .vc,border,2px solid #1c1a3b,False
+1,,.deck .vc,box-shadow,4px 5px 0 #1c1a3b,False
+1,,.deck-top,display,flex,False
+1,,.deck-top,align-items,center,False
+1,,.deck-top,gap,8px,False
+1,,.deck-top,color,#5a5770,False
+1,,.deck-top,font-size,11px,False
+1,,.deck-top,letter-spacing,.1em,False
+1,,.deck-top,margin-bottom,26px,False
+1,,.deck-top svg,color,#5b4bff,False
+1,,.deck-top svg,width,26px,False
+1,,.deck-top svg,height,26px,False
+1,,.deck-detail,margin-top,24px,False
+1,,.deck-detail,display,flex,False
+1,,.deck-detail,align-items,center,False
+1,,.deck-detail,gap,7px,False
+1,,.deck-detail,background,#E9E3FA,False
+1,,.deck-detail,padding,11px,False
+1,,.deck-detail,border-radius,9px,False
+1,,.deck-detail,font-size,13px,False
+1,,.deck-detail,font-weight,600,False
+1,,.deck .p1,transform,"translate(25px,-16px) rotate(8deg)",False
+1,,.deck .p1,background,#E7DFFF,False
+1,,.deck .p2,transform,"translate(-22px,-25px) rotate(-13deg)",False
+1,,.deck .p2,background,#D9EADF,False
+1,,.deck .vc strong,overflow-wrap,anywhere,False
+1,,.reviews,background,#0F0E22,False
+1,,.reviews,padding,100px 0 90px,False
+1,,.reviews .collage,grid-template-columns,"repeat(3,minmax(0,1fr))",False
+1,,.reviews .collage,gap,28px,False
+1,,.reviews .collage,padding,70px 0 25px,False
+1,,.collage .rv,background,var(--scenario),True
+1,,.collage .rv,min-height,230px,False
+1,,.collage .rv,padding,24px,False
+1,,.collage .rv,box-shadow,4px 4px 0 #0008,False
+1,,.collage .rv,color,#1c1a3b,False
+1,,.collage .rv,transform,rotate(-2deg),False
+1,,.collage .rv:nth-child(2n),transform,translateY(18px) rotate(2deg),False
+1,,.collage .rv:nth-child(3n),transform,rotate(3deg),False
+1,,.rv .sample,position,static,False
+1,,.rv .sample,display,block,False
+1,,.rv .sample,font-size,10px,False
+1,,.rv .sample,letter-spacing,.1em,False
+1,,.rv .sample,color,#5a5770,False
+1,,.scenario-icon,margin,18px 0 10px,False
+1,,.scenario-icon,color,#5b4bff,False
+1,,.scenario-icon svg,width,29px,False
+1,,.scenario-icon svg,height,29px,False
+1,,.rv h3,font-size,32px,False
+1,,.rv h3,line-height,1.05,False
+1,,.scenario-footer,margin-top,20px,False
+1,,.scenario-footer,font-size,12px,False
+1,,.scenario-footer,display,flex,False
+1,,.scenario-footer,gap,6px,False
+1,,.scenario-footer,align-items,center,False
+1,,.faq2,padding-top,100px,False
+1,,.faq2,padding-bottom,90px,False
+1,,.faq-box,min-height,440px,False
+1,,.faq-a,background,#E9E3FA,False
+1,,.chat-shell,display,grid,False
+1,,.chat-shell,gap,14px,False
+1,,.chat-shell,align-content,start,False
+1,,.chat-shell,position,relative,False
+1,,.chat-shell,padding,14px 0,False
+1,,.question-bubble,justify-self,end,False
+1,,.question-bubble,background,#5b4bff,False
+1,,.question-bubble,color,white,False
+1,,.question-bubble,padding,12px 15px,False
+1,,.question-bubble,border-radius,16px 16px 3px 16px,False
+1,,.question-bubble,font-size,14px,False
+1,,.question-bubble,max-width,80%,False
+1,,.faq-a .chat,justify-self,start,False
+1,,.faq-a .chat,border-radius,16px 16px 16px 4px,False
+1,,.faq-a .chat,font-size,16px,False
+1,,.faq-a .chat,line-height,1.5,False
+1,,.faq-a .chat,min-height,0,False
+1,,.faq-a .chat,max-width,90%,False
+1,,.faq-a .chat,box-shadow,0 3px 12px #1c1a3b0d,False
+1,,.chat-mark,width,38px,False
+1,,.chat-mark,border-radius,8px,False
+1,,.chat.typing,color,#5a5770,False
+1,,.final2,min-height,650px,False
+1,,.final-envelope,position,absolute,False
+1,,.final-envelope,z-index,2,False
+1,,.final-envelope,left,12%,False
+1,,.final-envelope,bottom,85px,False
+1,,.final-envelope,width,78px,False
+1,,.final-envelope,animation,companion 4s ease-in-out infinite,False
+1,,.final-envelope,transform,rotate(-9deg),False
+1,,.final-envelope img,width,100%,False
+1,,.final-envelope img,border-radius,20px,False
+1,,.footer-products,display,grid,False
+1,,.footer-products,grid-template-columns,1fr 1fr,False
+1,,.footer-products,gap,16px,False
+1,,.footer-products,margin,20px 0 42px,False
+1,,.footer-products a,display,flex,False
+1,,.footer-products a,align-items,center,False
+1,,.footer-products a,gap,14px,False
+1,,.footer-products a,background,#E9E3FA,False
+1,,.footer-products a,border-radius,14px,False
+1,,.footer-products a,padding,18px,False
+1,,.footer-products a,color,#1c1a3b,False
+1,,.footer-products a>svg:first-child,width,38px,False
+1,,.footer-products a>svg:first-child,height,38px,False
+1,,.footer-products a>svg:first-child,color,#5b4bff,False
+1,,.footer-products a>svg:last-child,margin-left,auto,False
+1,,.footer-products small,display,block,False
+1,,.footer-products small,color,#5a5770,False
+1,,.foot2 .brand-end,width,"min(95%,900px)",False
+1,,.foot2 .brand-end,padding,0,False
+1,,.foot2 .brand-end,background,transparent,False
+1,,.foot2 .brand-end,border-radius,0,False
+1,,.word-mask,display,inline-block,False
+1,,.word-mask,overflow,hidden,False
+1,,.word-mask,vertical-align,bottom,False
+1,,.word-mask,padding,0 .06em .16em,False
+1,,.word-mask,margin,0 -.06em -.16em,False
+1,,.word-mask>span,display,inline-block,False
+1,,".motion .offscreen,.motion .offscreen *",animation-play-state,paused,True
+1,,.btn:active,scale,.96,False
+1,,.btn,transition,"transform .2s,box-shadow .2s,scale .12s,translate .3s",False
+1,,.intro-mark img,width,"min(270px,65vw)",False
+1,,.intro-mark img,animation,introLogo .6s both,False
+1, @keyframes introLogo,from,opacity,0,False
+1, @keyframes introLogo,from,scale,.75,False
+1, @keyframes introLogo,from,clip-path,inset(0 50% round 12px),False
+1, @keyframes introLogo,to,opacity,1,False
+1, @keyframes introLogo,to,scale,1,False
+1, @keyframes introLogo,to,clip-path,inset(0 round 12px),False
+1,,.launch-wipe,position,fixed,False
+1,,.launch-wipe,inset,0,False
+1,,.launch-wipe,z-index,300,False
+1,,.launch-wipe,background,#5b4bff,False
+1,,.launch-wipe,display,grid,False
+1,,.launch-wipe,place-items,center,False
+1,,.launch-wipe,pointer-events,none,False
+1,,.launch-wipe img,width,130px,False
+1,,.menu-mobile,display,none,False
+1, @media (max-width:1100px),.hero-companion,right,4%,False
+1, @media (max-width:1100px),.hero-companion,width,76px,False
+1, @media (max-width:1100px),.hero-companion,top,370px,False
+1, @media (max-width:1100px),.companion-bubble,right,58px,False
+1, @media (max-width:1100px),.easy-grid,gap,50px,False
+1, @media (max-width:1100px),.trust2,gap,22px,False
+1, @media (max-width:1100px),.trust2,padding,30px,False
+1, @media (max-width:1100px),.seals,gap,7px,False
+1, @media (max-width:1100px),.seals span,width,84px,False
+1, @media (max-width:1100px),.seals span,height,84px,False
+1, @media (max-width:1100px),.how-pin,gap,30px,False
+1, @media (max-width:1100px),.how-pin,grid-template-columns,1fr 340px 1fr,False
+1, @media (max-width:900px),.hero,min-height,0,False
+1, @media (max-width:900px),.hero,padding-top,42px,False
+1, @media (max-width:900px),.hero-companion,display,none,False
+1, @media (max-width:900px),.mail-flow,height,220px,False
+1, @media (max-width:900px),.apps,padding,80px 0 70px,False
+1, @media (max-width:900px),.apps .stage,height,570px,False
+1, @media (max-width:900px),.phone2,transform,scale(.83),False
+1, @media (max-width:900px),.floating-note,font-size,12px,False
+1, @media (max-width:900px),.floating-note,padding,10px,False
+1, @media (max-width:900px),.fn1,left,12%,False
+1, @media (max-width:900px),.fn1,top,28%,False
+1, @media (max-width:900px),.fn2,right,8%,False
+1, @media (max-width:900px),.fn2,bottom,27%,False
+1, @media (max-width:900px),.platform-strip,gap,15px,False
+1, @media (max-width:900px),.platform-strip,font-size,12px,False
+1, @media (max-width:900px),.how,height,auto,False
+1, @media (max-width:900px),.how,padding,70px 0,False
+1, @media (max-width:900px),.how-pin,grid-template-columns,1fr,False
+1, @media (max-width:900px),.how-pin,gap,22px,False
+1, @media (max-width:900px),.how-card,height,480px,False
+1, @media (max-width:900px),.how-card,max-width,360px,False
+1, @media (max-width:900px),.easy-grid,gap,25px,False
+1, @media (max-width:900px),.easy-demo,height,270px,False
+1, @media (max-width:900px),.easy-demo,top,20px,False
+1, @media (max-width:900px),.easy-list .ef,min-height,130px,False
+1, @media (max-width:900px),.easy-list .ef,padding,22px 12px,False
+1, @media (max-width:900px),.easy-list .ef:not(.on),opacity,.8,False
+1, @media (max-width:900px),.trust2,grid-template-columns,1fr,False
+1, @media (max-width:900px),.seals,justify-content,flex-start,False
+1, @media (max-width:900px),.check2,gap,32px,False
+1, @media (max-width:900px),.reviews .collage,grid-template-columns,"repeat(2,minmax(0,1fr))",False
+1, @media (max-width:900px),.reviews .collage,gap,18px,False
+1, @media (max-width:900px),.faq2,padding,70px 0,False
+1, @media (max-width:900px),.faq-box,min-height,0,False
+1, @media (max-width:900px),.final2,min-height,510px,False
+1, @media (max-width:900px),.final-envelope,width,55px,False
+1, @media (max-width:900px),.final-envelope,bottom,55px,False
+1, @media (max-width:900px),.menu-mobile,display,inline-flex,False
+1, @media (max-width:900px),.menu-mobile,align-items,center,False
+1, @media (max-width:900px),.menu-mobile,justify-content,center,False
+1, @media (max-width:900px),.menu-mobile,background,none,False
+1, @media (max-width:900px),.menu-mobile,border,0,False
+1, @media (max-width:900px),.menu-mobile,color,var(--ink),False
+1, @media (max-width:900px),.menu-mobile,min-width,44px,False
+1, @media (max-width:900px),.menu-mobile,min-height,44px,False
+1, @media (max-width:900px),.menu-mobile,cursor,pointer,False
+1, @media (max-width:900px),nav .links.mobile-open,display,flex,False
+1, @media (max-width:900px),nav .links.mobile-open,position,absolute,False
+1, @media (max-width:900px),nav .links.mobile-open,top,100%,False
+1, @media (max-width:900px),nav .links.mobile-open,left,0,False
+1, @media (max-width:900px),nav .links.mobile-open,right,0,False
+1, @media (max-width:900px),nav .links.mobile-open,flex-direction,column,False
+1, @media (max-width:900px),nav .links.mobile-open,background,#F6F5F1,False
+1, @media (max-width:900px),nav .links.mobile-open,padding,18px,False
+1, @media (max-width:900px),nav .links.mobile-open,border,1px solid #d9d6cc,False
+1, @media (max-width:900px),nav .links.mobile-open,border-radius,12px,False
+1, @media (max-width:900px),nav .links.mobile-open,box-shadow,0 10px 20px #1c1a3b15,False
+1, @media (max-width:900px),nav .links.mobile-open .pill,display,none,False
+1, @media (max-width:560px),.hero h1,font-size,"clamp(46px,12vw,62px)",False
+1, @media (max-width:560px),.hero h1,line-height,1.02,False
+1, @media (max-width:560px),.hero .lead,font-size,16px,False
+1, @media (max-width:560px),.hero .lead,max-width,340px,False
+1, @media (max-width:560px),.hero .btns,gap,9px,False
+1, @media (max-width:560px),.hero .btns,margin-top,23px,False
+1, @media (max-width:560px),.hero .btns .btn,font-size,13px,False
+1, @media (max-width:560px),.hero .btns .btn,padding,12px 15px,False
+1, @media (max-width:560px),.mail-flow,height,174px,False
+1, @media (max-width:560px),.mail-flow,margin-top,20px,False
+1, @media (max-width:560px),.apps .stage,height,535px,False
+1, @media (max-width:560px),.apps .stage,margin-top,14px,False
+1, @media (max-width:560px),.phone2,transform,scale(.77),False
+1, @media (max-width:560px),.tile,width,65px,False
+1, @media (max-width:560px),.tile,height,65px,False
+1, @media (max-width:560px),.tile,border-radius,17px,False
+1, @media (max-width:560px),.tile svg,width,29px,True
+1, @media (max-width:560px),.tile svg,height,29px,True
+1, @media (max-width:560px),.floating-note,display,none,False
+1, @media (max-width:560px),.speed2,margin-top,-27px,False
+1, @media (max-width:560px),.speed2,padding,60px 12px 24px,False
+1, @media (max-width:560px),.browser-bar,padding,10px,False
+1, @media (max-width:560px),.browser-bar,font-size,10px,False
+1, @media (max-width:560px),.demo-head,font-size,15px,False
+1, @media (max-width:560px),.demo-head img,width,26px,False
+1, @media (max-width:560px),.demo-table-head,font-size,11px,False
+1, @media (max-width:560px),.demo-inner,padding,13px,False
+1, @media (max-width:560px),.demo-actions .btn,font-size,12px,False
+1, @media (max-width:560px),.how-card,height,460px,False
+1, @media (max-width:560px),.how-card,width,100%,False
+1, @media (max-width:560px),.how-card,max-width,330px,False
+1, @media (max-width:560px),.st,padding,22px,False
+1, @media (max-width:560px),.st h3,font-size,34px,False
+1, @media (max-width:560px),.easy,padding-top,70px,False
+1, @media (max-width:560px),.easy-demo,position,relative,False
+1, @media (max-width:560px),.easy-demo,top,auto,False
+1, @media (max-width:560px),.easy-demo,height,250px,False
+1, @media (max-width:560px),.easy-list .ef,min-height,90px,False
+1, @media (max-width:560px),.easy-list .ef h3,font-size,26px,False
+1, @media (max-width:560px),.trust2,padding,24px 18px,False
+1, @media (max-width:560px),.trust2,margin-top,35px,False
+1, @media (max-width:560px),.seals span,width,78px,False
+1, @media (max-width:560px),.seals span,height,78px,False
+1, @media (max-width:560px),.seals,gap,8px,False
+1, @media (max-width:560px),.foryou2 .fy-card,min-height,0,False
+1, @media (max-width:560px),.foryou2 .fy-card,padding,23px,False
+1, @media (max-width:560px),.fy-card h3,font-size,32px,False
+1, @media (max-width:560px),.check2 .cl>div,font-size,15px,False
+1, @media (max-width:560px),.deck,height,420px,False
+1, @media (max-width:560px),.deck .vc,height,300px,False
+1, @media (max-width:560px),.deck .vc,padding,18px,False
+1, @media (max-width:560px),.deck .vc h3,font-size,30px,False
+1, @media (max-width:560px),.reviews .collage,grid-template-columns,1fr,False
+1, @media (max-width:560px),.reviews .collage,padding-top,35px,False
+1, @media (max-width:560px),.collage .rv,transform,none,True
+1, @media (max-width:560px),.collage .rv,min-height,190px,False
+1, @media (max-width:560px),.footer-products,grid-template-columns,1fr,False
+1, @media (max-width:560px),.final-envelope,display,none,False
+1, @media (max-width:560px),.foot2 .brand-end,width,100%,False
+1, @media (max-width:560px),.logo img,width,100px,False
+1, @media (max-width:560px),.nav .btn,font-size,12px,False
+1, @media (prefers-reduced-motion:reduce),.how,height,auto,False
+1, @media (prefers-reduced-motion:reduce),.how-pin,position,relative,False
+1, @media (prefers-reduced-motion:reduce),.how-pin,height,auto,False
+1, @media (prefers-reduced-motion:reduce),.easy-list .ef,min-height,100px,False
+1, @media (prefers-reduced-motion:reduce),.word-mask>span,transform,none,True
+1, @media (prefers-reduced-motion:reduce),.word-mask>span,opacity,1,True
+1, @media (prefers-reduced-motion:reduce),.launch-wipe,display,none,False
+1, @media (prefers-reduced-motion:reduce),".hero-companion,.final-envelope",animation,none,False
+2,,.foot2 .brand-end,background,#1C1A3B,False
+2,,.foot2 .brand-end,border-radius,22px,False
+2,,.foot2 .brand-end,padding,20px 28px,False
+2,,.foot2 .brand-end,width,"min(100%,900px)",False
+2,,.foot2 .brand-end,object-fit,contain,False
+2,,.phone2,opacity,1,True
+2,,.phone2 .screen,background,#f3efff,False
+2,,.rv .sample,border,none,True
+2,,.rv .sample,padding,0,True
+2,,.hero .flow-hub,z-index,4,False
+2,,.menu-mobile:focus-visible,outline,3px solid #5B4BFF,False
+2,,.apps .stage .lanes,z-index,0,False
+2,,.apps .stage .phone2,z-index,2,False
+2,,.floating-note,z-index,3,False
+2,,.easy-list .ef:focus-visible,opacity,1,False
+2,,.faq-q details:focus-within,outline,2px solid #A7A3C2,False
+2,,.faq-q details:focus-within,outline-offset,-2px,False
+2, @media (max-width:560px),.foot2 .brand-end,padding,12px 16px,False
+2, @media (max-width:560px),.foot2 .brand-end,border-radius,14px,False
+3,,nav a[aria-current],border-radius,8px,False
+3,,.easy-list .ef:not(.on),opacity,.75,False
+3,,".hero .btn,.final2 .btn",position,relative,False
+3,,".hero .btn,.final2 .btn",overflow,hidden,False
+3,,".hero .btn,.final2 .btn",transition,"translate .25s,transform .2s,box-shadow .2s",False
+3,,".hero .btn::after,.final2 .btn::after",content,"""""",False
+3,,".hero .btn::after,.final2 .btn::after",position,absolute,False
+3,,".hero .btn::after,.final2 .btn::after",inset,0,False
+3,,".hero .btn::after,.final2 .btn::after",background,"linear-gradient(110deg,transparent 32%,#ffffff52 49%,transparent 65%)",False
+3,,".hero .btn::after,.final2 .btn::after",translate,-105% 0,False
+3,,".hero .btn::after,.final2 .btn::after",transition,translate .55s,False
+3,,".hero .btn::after,.final2 .btn::after",pointer-events,none,False
+3, @media (hover:hover),".hero .btn:hover::after,.final2 .btn:hover::after",translate,105% 0,False
+3, @media (min-width:901px),.easy-list .ef,min-height,29vh,False
+3, @media (min-width:901px),.easy-demo,position,sticky,False
+3,,.links a,padding,5px,False
+3,,.easy-list .ef,min-height,74px,False
+3,,.tags2 button,min-height,44px,False
+3,,.tags2 button[aria-pressed=true],background,var(--ink),False
+3,,.tags2 button[aria-pressed=true],color,#fff,False
+3,,".st[aria-hidden=true],.dm[aria-hidden=true]",pointer-events,none,False
+3,,.check2 .lead,margin-bottom,22px,False
+3, @media (prefers-reduced-motion:reduce),.how,height,auto,False
+3, @media (prefers-reduced-motion:reduce),.how,padding,55px 0,False
+3, @media (prefers-reduced-motion:reduce),.how-pin,position,relative,False
+3, @media (prefers-reduced-motion:reduce),.how-pin,height,auto,False
+4,,.apps .phone2.is-live,overflow,visible,False
+4,,.apps .phone2.is-live .screen,overflow,visible,False
+4,,".apps .phone-mail,.apps .floating-note,.apps .phone-copy,.apps .phone-progress i,.apps .phone-timer span:first-child",transition,"all .42s cubic-bezier(.22,.61,.36,1)",False
+4,,.apps .phone-mail.temply-hidden,opacity,0,False
+4,,.apps .phone-mail.temply-hidden,transform,translateY(16px) scale(.985),False
+4,,.apps .phone-mail.temply-hidden,pointer-events,none,False
+4,,.apps .phone-mail.temply-hidden,max-height,0,False
+4,,.apps .phone-mail.temply-hidden,overflow,hidden,False
+4,,.apps .phone-mail.temply-hidden,margin,0,False
+4,,.apps .phone-mail.temply-hidden,padding-top,0,True
+4,,.apps .phone-mail.temply-hidden,padding-bottom,0,True
+4,,.apps .phone-mail.temply-hidden,border-width,0,True
+4,,.apps .phone-mail.temply-hidden *,opacity,0,False
+4,,.apps .phone-mail.temply-enter,animation,"templyMailEnter .62s cubic-bezier(.2,.9,.2,1) both",False
+4,,.apps .phone-mail.temply-highlight,box-shadow,"0 0 0 2px #5b4bff30,0 18px 32px #5b4bff20",True
+4,,.apps .phone-mail.temply-highlight,transform,translateY(-1px) scale(1.01),False
+4,,.apps .phone-mail.temply-code code,display,block,False
+4,,.apps .phone-mail.temply-code code,letter-spacing,.08em,False
+4,,.apps .phone-mail.temply-attachment small:last-child,display,flex,False
+4,,.apps .phone-mail.temply-attachment small:last-child,align-items,center,False
+4,,.apps .phone-mail.temply-attachment small:last-child,gap,5px,False
+4,,.apps .phone-mail.temply-attachment small:last-child,color,#5a5770,False
+4,,.apps .phone-mail .mail-pill,display,inline-flex,False
+4,,.apps .phone-mail .mail-pill,align-items,center,False
+4,,.apps .phone-mail .mail-pill,gap,4px,False
+4,,.apps .phone-mail .mail-pill,margin-top,6px,False
+4,,.apps .phone-mail .mail-pill,background,#ece8fb,False
+4,,.apps .phone-mail .mail-pill,color,#4537bc,False
+4,,.apps .phone-mail .mail-pill,border-radius,999px,False
+4,,.apps .phone-mail .mail-pill,padding,4px 8px,False
+4,,.apps .phone-mail .mail-pill,font-size,10px,False
+4,,.apps .phone-mail .mail-pill,font-weight,700,False
+4,,.apps .phone-mail .mail-pill i,width,12px,False
+4,,.apps .phone-mail .mail-pill i,height,12px,False
+4,,.apps .avatar.avatar-accent,background,#eeebfb,False
+4,,.apps .avatar.avatar-accent,color,#5b4bff,False
+4,,.apps .avatar.avatar-accent,box-shadow,inset 0 0 0 1px #d8d0f7,False
+4,,.apps .avatar.avatar-wait,background,#ece8fb,False
+4,,.apps .avatar.avatar-wait,color,#8a83ac,False
+4,,.apps .floating-note,opacity,0,False
+4,,.apps .floating-note,transform,translateY(18px) scale(.96),False
+4,,.apps .floating-note,pointer-events,none,False
+4,,.apps .floating-note.note-live,opacity,1,False
+4,,.apps .floating-note.note-live,transform,translateY(0) scale(1),False
+4,,.apps .floating-note.note-pop,animation,"templyToast .7s cubic-bezier(.16,1,.3,1)",False
+4,,".apps .floating-note.fn1,.apps .floating-note.fn2",will-change,"transform,opacity",False
+4,,.apps .phone-inbox strong,display,flex,False
+4,,.apps .phone-inbox strong,align-items,center,False
+4,,.apps .phone-inbox strong,gap,8px,False
+4,,.apps .phone-inbox strong::after,content,"""""",False
+4,,.apps .phone-inbox strong::after,width,7px,False
+4,,.apps .phone-inbox strong::after,height,7px,False
+4,,.apps .phone-inbox strong::after,border-radius,999px,False
+4,,.apps .phone-inbox strong::after,background,#5b4bff,False
+4,,.apps .phone-inbox strong::after,box-shadow,"0 0 0 0 rgba(91,75,255,.38)",False
+4,,.apps .phone-inbox strong::after,opacity,0,False
+4,,.apps .phone-inbox strong::after,transform,scale(.3),False
+4,,.apps .phone2.has-unread .phone-inbox strong::after,opacity,1,False
+4,,.apps .phone2.has-unread .phone-inbox strong::after,animation,templyUnread 1.6s ease-out infinite,False
+4,,.apps .phone-copy.live-copy,box-shadow,"0 12px 26px rgba(91,75,255,.22)",False
+4,,.apps .phone-copy.temply-highlight,transform,translateY(-1px),False
+4,,.apps .phone-copy.temply-highlight,box-shadow,"0 18px 34px rgba(91,75,255,.28)",False
+4,,.apps .phone-progress.live-progress i,box-shadow,"0 0 18px rgba(91,75,255,.28)",False
+4,,.apps .phone-bottom i.active,color,#5b4bff,False
+4,,.apps .phone-bottom i.active,transform,translateY(-1px) scale(1.04),False
+4,,.apps .phone-status .mail-signal,display,inline-flex,False
+4,,.apps .phone-status .mail-signal,gap,3px,False
+4,,.apps .phone-status .mail-signal,align-items,flex-end,False
+4,,.apps .phone-status .mail-signal i,width,3px,False
+4,,.apps .phone-status .mail-signal i,background,currentColor,False
+4,,.apps .phone-status .mail-signal i,border-radius,3px,False
+4,,.apps .phone-status .mail-signal i,display,block,False
+4,,.apps .phone-status .mail-signal i,opacity,.35,False
+4,,.apps .phone-status .mail-signal i:nth-child(1),height,5px,False
+4,,.apps .phone-status .mail-signal i:nth-child(2),height,7px,False
+4,,.apps .phone-status .mail-signal i:nth-child(3),height,9px,False
+4,,.apps .phone-status .mail-signal.active i,animation,templySignal 1s ease-in-out infinite,False
+4,,.apps .phone-status .mail-signal.active i:nth-child(2),animation-delay,.1s,False
+4,,.apps .phone-status .mail-signal.active i:nth-child(3),animation-delay,.2s,False
+4, @keyframes templyMailEnter,0%,opacity,0,False
+4, @keyframes templyMailEnter,0%,transform,translateY(24px) scale(.97),False
+4, @keyframes templyMailEnter,65%,opacity,1,False
+4, @keyframes templyMailEnter,65%,transform,translateY(-3px) scale(1.008),False
+4, @keyframes templyMailEnter,100%,opacity,1,False
+4, @keyframes templyMailEnter,100%,transform,translateY(0) scale(1),False
+4, @keyframes templyToast,0%,opacity,0,False
+4, @keyframes templyToast,0%,transform,translateY(26px) scale(.9),False
+4, @keyframes templyToast,65%,opacity,1,False
+4, @keyframes templyToast,65%,transform,translateY(-2px) scale(1.02),False
+4, @keyframes templyToast,100%,opacity,1,False
+4, @keyframes templyToast,100%,transform,translateY(0) scale(1),False
+4, @keyframes templyUnread,0%,box-shadow,"0 0 0 0 rgba(91,75,255,.34)",False
+4, @keyframes templyUnread,70%,box-shadow,"0 0 0 10px rgba(91,75,255,0)",False
+4, @keyframes templyUnread,100%,box-shadow,"0 0 0 0 rgba(91,75,255,0)",False
+4, @keyframes templySignal,"0%,100%",opacity,.32,False
+4, @keyframes templySignal,"0%,100%",transform,scaleY(.8),False
+4, @keyframes templySignal,50%,opacity,1,False
+4, @keyframes templySignal,50%,transform,scaleY(1.1),False
+4, @media (prefers-reduced-motion:reduce),".apps .phone-mail,.apps .floating-note,.apps .phone-copy,.apps .phone-progress i,.apps .phone-timer span:first-child",transition,none,True
+4, @media (prefers-reduced-motion:reduce),".apps .phone-mail,.apps .floating-note,.apps .phone-copy,.apps .phone-progress i,.apps .phone-timer span:first-child",animation,none,True
+5,,.product-film,padding,92px 24px 75px,False
+5,,.product-film,text-align,center,False
+5,,.product-film,max-width,1100px,False
+5,,.product-film,margin,auto,False
+5,,.film-intro,max-width,690px,False
+5,,.film-intro,margin,auto,False
+5,,.film-intro h2,font-size,"clamp(40px,6vw,76px)",False
+5,,.film-intro h2,margin,12px 0,False
+5,,.film-intro .lead,max-width,580px,False
+5,,.film-intro .lead,margin,15px auto 30px,False
+5,,.film-frame,border,1px solid #d9d6cc,False
+5,,.film-frame,border-radius,22px,False
+5,,.film-frame,overflow,hidden,False
+5,,.film-frame,background,#fff,False
+5,,.film-frame,box-shadow,0 16px 45px #1c1a3b12,False
+5,,.film-frame video,display,block,False
+5,,.film-frame video,width,100%,False
+5,,.film-frame video,aspect-ratio,16/9,False
+5,,.film-frame video,object-fit,contain,False
+5,,.film-frame video,background,#fff,False
+5,,.film-caption,font,500 12px system-ui,False
+5,,.film-caption,color,#5a5770,False
+5,,.film-caption,margin,15px 0 0,False
+5,,.product-film+.speed2,margin-top,0,False
+5,,"#steps .st.on .step-object,#steps .st.on .step-sticker",animation,none,False
+5,,"#steps .step-object,#steps .step-sticker,#steps .step-arrow,#steps .mini-message,#steps .step-code,#steps .mini-action",will-change,"transform,opacity",False
+5,,#steps .mini-action,position,relative,False
+5,,#steps .mini-action.demo-pressed,filter,brightness(.9),False
+5,,#steps .mini-action.demo-pressed,scale,.97,False
+5,,#steps .step-object code,min-height,1.3em,False
+5,,#steps .step-object .mini-message,min-height,42px,False
+5,,#steps .step-object .step-code,min-height,36px,False
+5,,#steps .how-nav button,transition,"color .3s,opacity .3s",False
+5,,#steps .step-sticker,z-index,2,False
+5,,#steps .how-text,min-width,0,False
+5,,#steps .st:not(.on),visibility,hidden,False
+5,,#steps .st:not(.on),transition,"opacity .38s,transform .38s,visibility 0s .38s",False
+5,,#steps .st.on,visibility,visible,False
+5,,#steps .st.on,transition,"opacity .38s,transform .38s,visibility 0s",False
+5,,#steps .step-object.receive-object,position,relative,False
+5,,#steps .receive-count,letter-spacing,.04em,False
+5,,#steps .step-cursor,position,absolute,False
+5,,#steps .step-cursor,right,17px,False
+5,,#steps .step-cursor,bottom,-11px,False
+5,,#steps .step-cursor,width,26px,False
+5,,#steps .step-cursor,height,26px,False
+5,,#steps .step-cursor,pointer-events,none,False
+5,,#steps .step-cursor,z-index,4,False
+5,,#steps .step-cursor,filter,drop-shadow(1px 2px 1px #1c1a3b50),False
+5,,#steps .step-cursor,opacity,0,False
+5,,#steps .how-card,isolation,isolate,False
+5,,#steps .step-object .demo-status,color,#1e7a4c,False
+5, @media (max-width:900px),.product-film,padding,60px 18px 52px,False
+5, @media (max-width:900px),.film-frame,border-radius,14px,False
+5, @media (max-width:560px),.product-film,padding,48px 14px 38px,False
+5, @media (max-width:560px),.film-intro .lead,font-size,16px,False
+5, @media (max-width:560px),.film-caption,font-size,11px,False
+5, @media (prefers-reduced-motion:reduce),#steps *,animation,none,True
+5, @media (prefers-reduced-motion:reduce),#steps *,transition,none,True
+5, @media (prefers-reduced-motion:reduce),#steps .step-cursor,display,none,False
+6,,.product-film,max-width,none,False
+6,,.product-film,margin,10px,False
+6,,.product-film,padding,"84px max(22px,calc((100% - 1100px)/2)) 66px",False
+6,,.product-film,background,#1C1A3B,False
+6,,.product-film,color,#fff,False
+6,,.product-film,border-radius,48px,False
+6,,.product-film,overflow,hidden,False
+6,,".film-intro .lead,.film-caption",color,#dcd6f2,False
+6,,.film-frame,transform-origin,center center,False
+6,,.film-frame,will-change,"transform,opacity",False
+6,,.film-frame,border,1px solid #8880ad,False
+6,,.film-frame,box-shadow,0 20px 55px #0003,False
+6,,.film-frame video,width,100%,False
+6,,.film-frame video,height,auto,False
+6,,.film-caption,margin-top,17px,False
+6,,.v7-demo-meta,display,flex,False
+6,,.v7-demo-meta,justify-content,space-between,False
+6,,.v7-demo-meta,gap,10px,False
+6,,.v7-demo-meta,align-items,center,False
+6,,.v7-demo-meta,font-size,12px,False
+6,,.v7-demo-meta,color,#5a5770,False
+6,,.v7-demo-meta,margin,16px 0 8px,False
+6,,.v7-demo-meta,flex-wrap,wrap,False
+6,,.v7-listen,display,flex,False
+6,,.v7-listen,align-items,center,False
+6,,.v7-listen,gap,7px,False
+6,,.v7-listen i,width,8px,False
+6,,.v7-listen i,height,8px,False
+6,,.v7-listen i,background,#1e7a4c,False
+6,,.v7-listen i,border-radius,50%,False
+6,,.v7-listen i,animation,v7pulse 2s infinite,False
+6,,.v7-expiry b,font-variant-numeric,tabular-nums,False
+6,,.v7-expiry b,color,#1c1a3b,False
+6,,.v7-expiry button,border,0,False
+6,,.v7-expiry button,background,transparent,False
+6,,.v7-expiry button,color,#4939e8,False
+6,,.v7-expiry button,font,inherit,False
+6,,.v7-expiry button,font-weight,700,False
+6,,.v7-expiry button,cursor,pointer,False
+6,,.v7-expiry button,padding,8px,False
+6,,.v7-progress,height,5px,False
+6,,.v7-progress,border-radius,5px,False
+6,,.v7-progress,background,#ded8ee,False
+6,,.v7-progress,margin-bottom,16px,False
+6,,.v7-progress,overflow,hidden,False
+6,,.v7-progress span,display,block,False
+6,,.v7-progress span,height,100%,False
+6,,.v7-progress span,background,#5b4bff,False
+6,,.v7-progress span,transition,width 1s linear,False
+6,,.v7-second,display,flex,False
+6,,.v7-second,gap,12px,False
+6,,.v7-second,align-items,center,False
+6,,.v7-second,padding,15px,False
+6,,.v7-second,background,white,False
+6,,.v7-second,border,1px solid #ded8ee,False
+6,,.v7-second,border-radius,12px,False
+6,,.v7-second,margin-top,9px,False
+6,,.v7-second,color,#1c1a3b,False
+6,,.v7-second,text-align,left,False
+6,,.v7-second[hidden],display,none,False
+6,,.v7-second div,display,grid,False
+6,,.v7-second div,gap,4px,False
+6,,.v7-second div,flex,1,False
+6,,.v7-second div,min-width,0,False
+6,,".v7-second small,.v7-second div span",font-size,12px,False
+6,,".v7-second small,.v7-second div span",color,#5a5770,False
+6,,.v7-avatar,display,grid,False
+6,,.v7-avatar,place-items,center,False
+6,,.v7-avatar,width,36px,False
+6,,.v7-avatar,height,36px,False
+6,,.v7-avatar,border-radius,10px,False
+6,,.v7-avatar,background,#e7dfff,False
+6,,.v7-avatar,color,#4939e8,False
+6,,.v7-avatar,font-weight,700,False
+6,,.v7-new,color,#4939e8,False
+6,,.v7-new,font-size,10px,False
+6,,.v7-new,font-weight,800,False
+6,,.v7-arrival,animation,"v7arrive .65s cubic-bezier(.16,1,.3,1) both",False
+6, @keyframes v7arrive,from,opacity,0,False
+6, @keyframes v7arrive,from,transform,translateY(15px) scale(.98),False
+6, @keyframes v7arrive,to,opacity,1,False
+6, @keyframes v7arrive,to,transform,none,False
+6, @keyframes v7pulse,70%,box-shadow,0 0 0 8px #1e7a4c00,False
+6, @keyframes v7pulse,0%,box-shadow,0 0 0 0 #1e7a4c45,False
+6,,#steps .how-pin,height,100svh,False
+6,,#steps .how-pin,min-height,0,False
+6,,.how-card,max-height,calc(100svh - 90px),False
+6,,#steps .st,overflow,hidden,False
+6,,.step-object img,width,65px,False
+6,,.step-object img,height,auto,False
+6,,.phone-top img,object-fit,contain,False
+6,,.phone-top img,height,auto,False
+6,,.demo-head img,object-fit,contain,False
+6,,.demo-head img,height,auto,False
+6,,.foot2 .brand-end,width,"min(100%,1100px)",False
+6,,.foot2 .brand-end,padding,30px 40px,False
+6,,.foot2 .brand-end,display,block,False
+6,,.foot2 .brand-end,margin-inline,auto,False
+6,,.deck .vc,transition,"transform .65s cubic-bezier(.2,.8,.2,1),box-shadow .35s,opacity .35s",False
+6,,.deck .vc.p0,--deck-rot,-2deg,False
+6,,.deck .vc.p1,--deck-rot,8deg,False
+6,,.deck .vc.p2,--deck-rot,-13deg,False
+6,,.deck .vc.p0 .deck-detail,transition,"background .3s,transform .3s",False
+6,,.deck .vc.p0:hover .deck-detail,background,#d9d0ff,False
+6,,.deck .vc.p0:hover .deck-detail,transform,translateY(-3px),False
+6,,.deck .vc.p0:focus-within,box-shadow,6px 8px 0 #5b4bff,False
+6,,.deck .vc[hidden],display,none,False
+6,,.reviews .rv,transition,"transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .35s",False
+6,,.reviews .rv,overflow,hidden,False
+6,,.reviews .rv .scenario-icon,transition,transform .35s,False
+6,,.reviews .rv .scenario-footer,transition,transform .35s,False
+6,,.reviews .rv a,color,inherit,False
+6,,.reviews .rv a,text-decoration,none,False
+6,,.reviews .rv a:focus-visible,outline,2px solid #5b4bff,False
+6,,.reviews .rv a:focus-visible,outline-offset,4px,False
+6,,.feature-graphic,transition,transform .35s,False
+6,,.easy-demo .dm.on .feature-graphic,animation,v7arrive .6s both,False
+6,,.easy-demo .dm.on .phone-progress i,animation,v7drain 8s linear infinite,False
+6, @keyframes v7drain,from,width,100%,False
+6, @keyframes v7drain,to,width,20%,False
+6, @media (hover:hover),.deck:hover .vc.p0,transform,translateY(-14px) rotate(0deg) scale(1.025),False
+6, @media (hover:hover),.deck:hover .vc.p0,box-shadow,9px 15px 0 #1c1a3b,False
+6, @media (hover:hover),.deck:hover .vc.p1,transform,"translate(45px,-28px) rotate(11deg)",False
+6, @media (hover:hover),.deck:hover .vc.p2,transform,"translate(-43px,-35px) rotate(-17deg)",False
+6, @media (hover:hover),.reviews .collage .rv:hover,transform,translateY(-9px) rotate(0deg) scale(1.025),False
+6, @media (hover:hover),.reviews .collage .rv:hover,box-shadow,8px 12px 0 #0007,False
+6, @media (hover:hover),.reviews .collage .rv:hover,z-index,2,False
+6, @media (hover:hover),.reviews .rv:hover .scenario-icon,transform,translateY(-4px) rotate(-8deg) scale(1.1),False
+6, @media (hover:hover),.reviews .rv:hover .scenario-footer,transform,translateX(7px),False
+6, @media (max-width:900px),.product-film,padding,55px 18px 40px,False
+6, @media (max-width:900px),.product-film,border-radius,28px,False
+6, @media (max-width:900px),.how,height,300svh,False
+6, @media (max-width:900px),.how,padding,0,False
+6, @media (max-width:900px),.how-pin,position,sticky,False
+6, @media (max-width:900px),.how-pin,top,0,False
+6, @media (max-width:900px),.how-pin,display,grid,False
+6, @media (max-width:900px),.how-pin,grid-template-columns,1fr,False
+6, @media (max-width:900px),.how-pin,grid-template-rows,"auto minmax(0,1fr) auto",False
+6, @media (max-width:900px),.how-pin,align-content,stretch,False
+6, @media (max-width:900px),.how-pin,justify-items,center,False
+6, @media (max-width:900px),.how-pin,gap,12px,False
+6, @media (max-width:900px),.how-pin,padding,80px 20px 20px,False
+6, @media (max-width:900px),.how-pin,height,100svh,False
+6, @media (max-width:900px),.how-nav,align-self,center,False
+6, @media (max-width:900px),.how-card,height,"min(480px,100%)",False
+6, @media (max-width:900px),.how-card,max-height,none,False
+6, @media (max-width:900px),.how-card,align-self,center,False
+6, @media (max-width:900px),.how-card,width,"min(100%,360px)",False
+6, @media (max-width:900px),.how-text,align-self,center,False
+6, @media (max-width:900px),.how-text,max-width,440px,False
+6, @media (max-width:900px),.how-text h3,font-size,"clamp(22px,4vw,32px)",False
+6, @media (max-width:900px),.how-text h3,margin,0,False
+6, @media (max-width:900px),.how-text p,font-size,14px,False
+6, @media (max-width:900px),.how-text p,line-height,1.35,False
+6, @media (max-width:900px),.easy-grid,display,grid,False
+6, @media (max-width:900px),.easy-grid,grid-template-columns,1fr,False
+6, @media (max-width:900px),.easy-demo,position,sticky,False
+6, @media (max-width:900px),.easy-demo,top,78px,False
+6, @media (max-width:900px),.easy-demo,z-index,2,False
+6, @media (max-width:900px),.easy-list .ef,min-height,30svh,False
+6, @media (max-width:900px),.foot2 .brand-end,padding,20px 26px,False
+6, @media (max-width:560px),.product-film,padding,42px 12px 30px,False
+6, @media (max-width:560px),.product-film,margin,8px 8px 0,False
+6, @media (max-width:560px),.how-pin,padding,70px 15px 14px,False
+6, @media (max-width:560px),.how-pin,gap,8px,False
+6, @media (max-width:560px),.how-card,height,"min(460px,100%)",False
+6, @media (max-width:560px),.how-card,max-width,330px,False
+6, @media (max-width:560px),.how-card .st,padding,18px,False
+6, @media (max-width:560px),.how-card .st,gap,7px,False
+6, @media (max-width:560px),.st h3,font-size,"clamp(27px,8vw,34px)",False
+6, @media (max-width:560px),.step-object,padding,10px,False
+6, @media (max-width:560px),.step-object,margin-top,5px,False
+6, @media (max-width:560px),.step-object,gap,6px,False
+6, @media (max-width:560px),.step-object img,width,48px,False
+6, @media (max-width:560px),.step-sticker,font-size,10px,False
+6, @media (max-width:560px),.how-text p,font-size,12px,False
+6, @media (max-width:560px),.easy-demo,top,66px,False
+6, @media (max-width:560px),.easy-demo,height,245px,False
+6, @media (max-width:560px),.easy-list .ef,min-height,27svh,False
+6, @media (max-width:560px),.foot2 .brand-end,padding,12px 17px,False
+6, @media (max-width:560px),.v7-demo-meta,font-size,11px,False
+6, @media (max-width:560px),.v7-second,padding,11px,False
+6, @media (max-height:650px) and (max-width:900px),.how-pin,padding-top,56px,False
+6, @media (max-height:650px) and (max-width:900px),.how-pin,gap,5px,False
+6, @media (max-height:650px) and (max-width:900px),.how-card .st,padding,13px,False
+6, @media (max-height:650px) and (max-width:900px),.how-card .st,gap,5px,False
+6, @media (max-height:650px) and (max-width:900px),.st h3,font-size,26px,False
+6, @media (max-height:650px) and (max-width:900px),.step-object img,width,35px,False
+6, @media (max-height:650px) and (max-width:900px),.step-object,padding,7px,False
+6, @media (max-height:650px) and (max-width:900px),.step-object,gap,4px,False
+6, @media (max-height:650px) and (max-width:900px),.step-sticker,position,relative,False
+6, @media (max-height:650px) and (max-width:900px),.step-sticker,inset,auto,True
+6, @media (max-height:650px) and (max-width:900px),.step-sticker,align-self,flex-start,False
+6, @media (max-height:650px) and (max-width:900px),.step-sticker,transform,none,True
+6, @media (max-height:650px) and (max-width:900px),.card-caption,position,static,True
+6, @media (max-height:650px) and (max-width:900px),.card-caption,font-size,9px,False
+6, @media (max-height:650px) and (max-width:900px),.how-text p,display,none,False
+6, @media (prefers-reduced-motion:reduce),.how,height,auto,False
+6, @media (prefers-reduced-motion:reduce),.how,padding,55px 0,False
+6, @media (prefers-reduced-motion:reduce),.how-pin,position,relative,False
+6, @media (prefers-reduced-motion:reduce),.how-pin,height,auto,False
+6, @media (prefers-reduced-motion:reduce),.how-pin,display,grid,False
+6, @media (prefers-reduced-motion:reduce),.how-card,height,460px,False
+6, @media (prefers-reduced-motion:reduce),.how-card,max-height,none,False
+6, @media (prefers-reduced-motion:reduce),.film-frame,transform,none,True
+6, @media (prefers-reduced-motion:reduce),.film-frame,opacity,1,True
+6, @media (prefers-reduced-motion:reduce),".v7-arrival,.v7-listen i,.easy-demo .dm.on .feature-graphic,.easy-demo .dm.on .phone-progress i",animation,none,True
+6, @media (prefers-reduced-motion:reduce),".deck .vc,.reviews .rv",transition,none,True
+6, @media (prefers-reduced-motion:reduce),.easy-demo,position,relative,False
+6, @media (prefers-reduced-motion:reduce),.easy-demo,top,auto,False
+6, @media (prefers-reduced-motion:reduce),.easy-list .ef,min-height,80px,False

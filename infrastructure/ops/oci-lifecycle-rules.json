@@ -1,0 +1,15 @@
+[
+  {
+    "action": "DELETE",
+    "is-enabled": true,
+    "name": "temply-backups-delete-after-14-days",
+    "object-name-filter": {
+      "exclusion-patterns": null,
+      "inclusion-patterns": null,
+      "inclusion-prefixes": ["temply/"]
+    },
+    "target": "objects",
+    "time-amount": 14,
+    "time-unit": "DAYS"
+  }
+]

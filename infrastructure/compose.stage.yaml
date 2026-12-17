@@ -1,0 +1,38 @@
+# Isolated VPS staging overlay. It must always be used with an explicit
+# -p temply-stage and infrastructure/compose.yaml. Never use for cutover.
+services:
+  db:
+    platform: linux/arm64
+  migrate:
+    platform: linux/arm64
+  api:
+    platform: linux/arm64
+    environment:
+      TEMPLY_STAGE_ALLOW_HTTP_LOOPBACK_ORIGIN: "true"
+  worker:
+    platform: linux/arm64
+  retention:
+    platform: linux/arm64
+  web:
+    platform: linux/arm64
+    ports: !override
+      - "127.0.0.1:18080:80"
+  smtp:
+    platform: linux/arm64
+    environment:
+      TEMPLY_SMTP_LOG_CONNECTION_CLOSES: "true"
+    ports: !override
+      - "127.0.0.1:12525:2525"
+  admin:
+    platform: linux/arm64
+  push:
+    platform: linux/arm64
+networks:
+  database:
+    ipam:
+      config:
+        - subnet: "${TEMPLY_DATABASE_SUBNET:?Set the reviewed staging database subnet}"
+  gateway:
+    ipam:
+      config:
+        - subnet: "${TEMPLY_GATEWAY_SUBNET:?Set the reviewed staging subnet}"
