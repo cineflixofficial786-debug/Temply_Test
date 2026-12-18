@@ -1,0 +1,219 @@
+name: Android dev client APK (debug, staging only)
+
+# Manual-only build of an installable DEBUG Expo development-client APK (arm64-v8a).
+#
+# What this does NOT do: no release signing, no secrets, no push/FCM config, no deploy,
+# no store upload, no production package ID. Output is a workflow artifact only.
+#
+# apps/mobile/android is gitignored in this repo (Expo prebuild / CNG), so the Android
+# project is generated here with `expo prebuild`, exactly as context/mobile-context.md
+# documents for the local Windows debug compile.
+#
+# Note: a debug dev client does not embed the JS bundle. It loads JS from Metro, and
+# EXPO_PUBLIC_TEMPLY_API_URL is applied when Metro serves the bundle (see
+# context/unit-29-gate6-phone-checklist.md), not when this APK is built.
+
+on:
+  workflow_dispatch:
+    inputs:
+      android_package:
+        description: "Android application ID for this dev build (must NOT be the production ID)"
+        required: true
+        default: "dev.temply.local"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-dev-client-apk-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CI: "1"
+  EXPO_NO_TELEMETRY: "1"
+  NPM_CONFIG_FUND: "false"
+  NPM_CONFIG_AUDIT: "false"
+
+jobs:
+  build:
+    name: Build debug dev-client APK (arm64-v8a)
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      ANDROID_PACKAGE: ${{ inputs.android_package }}
+      APK_DIR: apps/mobile/android/app/build/outputs/apk/debug
+    steps:
+      - name: Validate inputs (refuse production application IDs)
+        run: |
+          set -euo pipefail
+          if ! [[ "$ANDROID_PACKAGE" =~ ^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+$ ]]; then
+            echo "::error::android_package is not a valid Android application ID"
+            exit 1
+          fi
+          case "$ANDROID_PACKAGE" in
+            top.temply|top.temply.*)
+              echo "::error::Refusing to build a dev client with the production ID namespace (top.temply.*). Use a dev ID such as dev.temply.local."
+              exit 1
+              ;;
+          esac
+
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js (root package.json engines require ^24.3.0)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Pin npm to root package.json packageManager and check Node
+        run: |
+          set -euo pipefail
+          node -e 'const [a,b]=process.versions.node.split(".").map(Number); if (a!==24||b<3) { console.error("Need Node ^24.3.0, got "+process.version); process.exit(1); }'
+          PM="$(node -p "require('./package.json').packageManager")"
+          case "$PM" in npm@*) ;; *) echo "::error::Unexpected packageManager: $PM"; exit 1 ;; esac
+          npm install -g "$PM"
+          echo "node $(node -v), npm $(npm -v)"
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Set up Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Install JS dependencies from the lockfile
+        run: |
+          set -euo pipefail
+          mkdir -p logs
+          # Mobile workspace plus the workspace packages it depends on; exact versions come from package-lock.json.
+          npm ci -w @temply/mobile 2>&1 | tee logs/npm-ci.log
+
+      - name: Resolve Android SDK versions from React Native's catalog
+        id: ver
+        run: |
+          set -euo pipefail
+          f=node_modules/react-native/gradle/libs.versions.toml
+          get() { sed -nE "s/^$1[[:space:]]*=[[:space:]]*\"([^\"]+)\".*/\1/p" "$f" | head -n1; }
+          compile_sdk="$(get compileSdk)"; build_tools="$(get buildTools)"; ndk="$(get ndkVersion)"
+          for v in "$compile_sdk" "$build_tools" "$ndk"; do
+            [ -n "$v" ] || { echo "::error::Could not read Android versions from $f"; exit 1; }
+          done
+          {
+            echo "compile_sdk=$compile_sdk"
+            echo "build_tools=$build_tools"
+            echo "ndk=$ndk"
+          } >> "$GITHUB_OUTPUT"
+          echo "compileSdk=$compile_sdk buildTools=$build_tools ndk=$ndk"
+
+      - name: Install the exact SDK/NDK packages the project declares
+        env:
+          COMPILE_SDK: ${{ steps.ver.outputs.compile_sdk }}
+          BUILD_TOOLS: ${{ steps.ver.outputs.build_tools }}
+          NDK: ${{ steps.ver.outputs.ndk }}
+        run: |
+          set -euo pipefail
+          sdkmanager --install "platforms;android-${COMPILE_SDK}" "build-tools;${BUILD_TOOLS}" "ndk;${NDK}"
+
+      - name: Generate the Android project (expo prebuild)
+        run: |
+          set -euo pipefail
+          # TEMPLY_ANDROID_GOOGLE_SERVICES is intentionally NOT set: no FCM/push config in this dev build.
+          TEMPLY_ANDROID_PACKAGE="$ANDROID_PACKAGE" \
+            npm exec -w @temply/mobile -- expo prebuild --platform android --no-install 2>&1 | tee logs/prebuild.log
+          test -d apps/mobile/android
+          grep -qF "applicationId '${ANDROID_PACKAGE}'" apps/mobile/android/app/build.gradle
+
+      - name: Build debug APK (arm64-v8a only)
+        working-directory: apps/mobile/android
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          ./gradlew :app:assembleDebug --no-daemon --max-workers=2 --stacktrace \
+            -PreactNativeArchitectures=arm64-v8a \
+            -Dorg.gradle.jvmargs="-Xmx4g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8" \
+            2>&1 | tee "$GITHUB_WORKSPACE/logs/gradle-assembleDebug.log"
+
+      - name: Verify the APK and write evidence
+        env:
+          BUILD_TOOLS: ${{ steps.ver.outputs.build_tools }}
+          NDK: ${{ steps.ver.outputs.ndk }}
+          COMPILE_SDK: ${{ steps.ver.outputs.compile_sdk }}
+        run: |
+          set -euo pipefail
+          APK="$APK_DIR/app-debug.apk"
+          test -f "$APK"
+          mkdir -p out
+          cp "$APK" out/app-debug.apk
+          (cd out && sha256sum app-debug.apk > app-debug.apk.sha256)
+
+          AAPT2="$ANDROID_HOME/build-tools/$BUILD_TOOLS/aapt2"
+          SIZE="$(stat -c %s out/app-debug.apk)"
+          SHA="$(cut -d' ' -f1 out/app-debug.apk.sha256)"
+          BADGING="$("$AAPT2" dump badging out/app-debug.apk)"
+          PKG="$(sed -n "s/^package: name='\([^']*\)'.*/\1/p" <<<"$BADGING")"
+          VERSION_NAME="$(sed -n "s/^package: .*versionName='\([^']*\)'.*/\1/p" <<<"$BADGING")"
+          NATIVE_CODE="$(sed -n "s/^native-code: //p" <<<"$BADGING" | tr -d "'")"
+          ABIS="$(unzip -Z1 out/app-debug.apk | sed -n 's#^lib/\([^/]*\)/.*#\1#p' | sort -u | paste -sd, -)"
+          DEBUGGABLE="$(grep -c '^application-debuggable' <<<"$BADGING" || true)"
+          DEVLAUNCHER="$("$AAPT2" dump xmltree --file AndroidManifest.xml out/app-debug.apk | grep -ci 'devlauncher' || true)"
+          DEVCLIENT_DEP="$(node -p "require('./apps/mobile/package.json').dependencies['expo-dev-client'] || 'MISSING'")"
+          SCHEMES="$(grep -o 'android:scheme="[^"]*"' apps/mobile/android/app/src/main/AndroidManifest.xml | cut -d'"' -f2 | grep -vx 'https' | sort -u | paste -sd, -)"
+          GRADLE_DIST="$(sed -n 's#.*gradle-\([0-9.]*\)-bin.zip#\1#p' apps/mobile/android/gradle/wrapper/gradle-wrapper.properties)"
+
+          {
+            echo "## Debug Expo dev-client APK"
+            echo
+            echo "| Item | Value |"
+            echo "|---|---|"
+            echo "| Commit | \`$GITHUB_SHA\` |"
+            echo "| File | \`app-debug.apk\` |"
+            echo "| Size | $SIZE bytes |"
+            echo "| SHA-256 | \`$SHA\` |"
+            echo "| Application ID | \`$PKG\` (version $VERSION_NAME) |"
+            echo "| ABIs in APK | \`$ABIS\` (aapt2 native-code: $NATIVE_CODE) |"
+            echo "| Debuggable | $([ "$DEBUGGABLE" -ge 1 ] && echo yes || echo NO) |"
+            echo "| expo-dev-client dependency | \`$DEVCLIENT_DEP\` |"
+            echo "| Dev launcher in manifest | $([ "$DEVLAUNCHER" -ge 1 ] && echo yes || echo NO) |"
+            echo "| URL schemes | \`$SCHEMES\` |"
+            echo "| Push/FCM config | none (google-services file not provided) |"
+            echo "| Toolchain | node $(node -v), npm $(npm -v), $(java -version 2>&1 | head -n1), Gradle $GRADLE_DIST, compileSdk $COMPILE_SDK, build-tools $BUILD_TOOLS, NDK $NDK |"
+            echo
+            echo "Install (USB debugging on, device authorized): \`adb install -r app-debug.apk\`"
+            echo
+            echo "Not verified by this workflow: installation, app startup, Metro connection, staging API connectivity, any Gate 6 check."
+          } | tee out/BUILD-INFO.md >> "$GITHUB_STEP_SUMMARY"
+
+          fail=0
+          [ "$PKG" = "$ANDROID_PACKAGE" ] || { echo "::error::Application ID is $PKG, expected $ANDROID_PACKAGE"; fail=1; }
+          [ "$ABIS" = "arm64-v8a" ] || { echo "::error::APK contains ABIs [$ABIS], expected only arm64-v8a"; fail=1; }
+          [ "$DEBUGGABLE" -ge 1 ] || { echo "::error::APK is not debuggable"; fail=1; }
+          [ "$DEVLAUNCHER" -ge 1 ] || { echo "::error::expo-dev-launcher not found in the merged manifest"; fail=1; }
+          exit "$fail"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: temply-dev-client-debug-arm64-v8a-${{ github.run_number }}
+          path: out/
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
+
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-logs-${{ github.run_number }}
+          path: logs/
+          retention-days: 7
+          if-no-files-found: ignore
